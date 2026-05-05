@@ -1,0 +1,161 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.AI;
+using UnityEngine.Rendering;
+
+public class ZombieScript : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private Transform player;
+    public float currentLife;
+    public float speed;
+    public float maxLife = 3;
+    private bool isAttacking = false;
+    private bool isDead = false;
+    private int selectedMovement;
+    public movementType movementTypeSelected;
+    private NavMeshAgent agent;
+    private Animator animator;
+    private Coroutine currentMovementRoutine;
+    private bool isChasing = false;
+    public float chaseRange = 6f;
+    public float attackDistance = 0.5f;
+    private Rigidbody rb;
+    private float currentVelocity;
+    public enum movementType { 
+        statico, 
+        randomMovement,
+    }
+    void Start()
+    {
+        player = GameObject.FindGameObjectWithTag("Player").transform;
+        currentLife = maxLife;
+        selectedMovement = (int)movementTypeSelected;
+        agent = GetComponent<NavMeshAgent>();
+        animator = GetComponent<Animator>();
+        rb = GetComponent<Rigidbody>();
+        agent.speed = speed *1.5f;
+        if (movementTypeSelected == movementType.randomMovement)
+        {
+            StartRandomRoutine();
+        }
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        attack();
+
+        currentVelocity = rb.linearVelocity.magnitude;
+        animator.SetFloat("Velocity", currentVelocity);
+        if (movementTypeSelected == movementType.randomMovement && !isAttacking && !isChasing && currentMovementRoutine == null)
+        {
+            StartRandomRoutine();
+        }
+        Chase();
+    }
+    private void attack()
+    {
+        if(agent.remainingDistance <= attackDistance) {
+            isAttacking = true;
+            animator.SetBool("isAttacking", isAttacking);
+        }
+        else
+        {
+            isAttacking = false;
+            animator.SetBool("isAttacking", isAttacking);
+        }
+    }
+    private void StartRandomRoutine()
+    {
+        StopCurrentRoutine();
+        currentMovementRoutine = StartCoroutine(RandomMovement());
+    }
+    private void StopCurrentRoutine()
+    {
+        if (currentMovementRoutine != null)
+        {
+            StopCoroutine(currentMovementRoutine);
+            currentMovementRoutine = null;
+        }
+    }
+    private Vector3 GetRandomNavPos()
+    {
+        Vector3 randomDirection = Random.insideUnitSphere * Random.Range(10f, 30f); 
+        randomDirection += transform.position; 
+        NavMeshHit hit;
+        if (NavMesh.SamplePosition(randomDirection, out hit, 10f, NavMesh.AllAreas))
+        {
+            return hit.position;   
+        }
+        return transform.position;
+    }
+    private IEnumerator RandomMovement()
+    {
+        
+        while (true)
+        {
+            Vector3 randomPos = GetRandomNavPos();
+            agent.SetDestination(randomPos);
+            yield return WaitUntilDestination();
+            yield return new WaitForSeconds(agent.stoppingDistance);
+        }
+    }
+    private IEnumerator WaitUntilDestination()
+    {
+        while (agent.pathPending || agent.remainingDistance > 0.1f)
+        {
+            yield return null;
+        }
+        
+    }
+    private void Chase()
+    {
+        float distance = Vector3.Distance(transform.position, player.position);
+        if (distance <= chaseRange)
+        {
+            isChasing = true;
+            StopCurrentRoutine();
+            
+            agent.SetDestination(player.position);
+        }
+        else
+        {
+            isChasing = false;
+        }
+    }
+    public void TryApplyDamageToPlayer()
+    {
+        if (player == null) return;
+        float distance = Vector3.Distance(transform.position, player.position);
+        if (distance <= attackDistance)
+        {
+            player.GetComponent<DamageReceiveScript>().ReceiveDamage(1);
+            
+        }
+    }
+   
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(transform.position, chaseRange);
+
+       
+    }
+    public void TakeDamage(int damage)
+    {
+        currentLife -= damage;
+        if (currentLife <= 0)
+        {
+            Die();
+        }
+    }
+    private void Die()
+    {
+        //isDead = true;
+        //animator.SetTrigger("Die");
+        //agent.isStopped = true;
+        Destroy(gameObject);
+    }
+}

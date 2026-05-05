@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\beltmelescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\beltmelescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|c:\\users\\eric carrascosa\\onedrive\\escritorio\\uni\\curso 3\\videogame 3d\\reviu la guerra\\assets\\resourcesviulaguerra\\scripts\\gunscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\gunscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\beltscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\beltscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\magazine\\magazinescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\magazine\\magazinescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\meleattackscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\meleattackscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\magazine\\magazinsocketscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\magazine\\magazinsocketscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\zombiescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\zombiescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\assets\\resourcesviulaguerra\\scripts\\bulletscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15547902-5DFB-6699-B4C9-72859A85DB19}|Assembly-CSharp.csproj|solutionrelative:assets\\resourcesviulaguerra\\scripts\\bulletscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GunScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\GunScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\GunScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\GunScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\GunScript.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:27:39.95Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BeltMeleScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltMeleScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltMeleScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltMeleScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltMeleScript.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:25:33.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MeleAttackScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\MeleAttackScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\MeleAttackScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\MeleAttackScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\MeleAttackScript.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:18:46.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BeltScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BeltScript.cs",
+              "ViewState": "AgIAAA8AAAAAPMtYO/4FwB4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:56:55.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MagazineScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazineScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazineScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazineScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazineScript.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAuwFoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:39:38.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MagazinSocketScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazinSocketScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazinSocketScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazinSocketScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\Magazine\\MagazinSocketScript.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:33:54.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CharacterController.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\CharacterController.cs",
+              "ViewState": "AgIAABoCAAAAAAAAAAAuwBwCAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:49:53.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Input\\Controllers\\Controller.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:46:44.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OVRCameraRig.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.core@f8b4cfb2789f\\Scripts\\OVRCameraRig.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAkwP4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T17:18:33.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ZombieScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\ZombieScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\ZombieScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\ZombieScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\ZombieScript.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAowIkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:17:50.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FirstPersonLocomotor.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Locomotion\\FirstPersonLocomotor.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAewCoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:51:38.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HandGrabInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\HandGrab\\HandGrabInteractable.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAYwMYAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:26:39.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GrabInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.meta.xr.sdk.interaction@0a0b3efbe99d\\Runtime\\Scripts\\Interaction\\Models\\Grab\\GrabInteractable.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIBJwI0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:24:35.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@a6e30d1f59f5\\Shaders\\Lit.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-02-24T10:15:50.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BulletScript.cs",
+              "DocumentMoniker": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BulletScript.cs",
+              "RelativeDocumentMoniker": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BulletScript.cs",
+              "ToolTip": "C:\\Users\\Eric Carrascosa\\OneDrive\\Escritorio\\Uni\\Curso 3\\Videogame 3D\\Reviu La guerra\\Assets\\ResourcesVIuLaGuerra\\Scripts\\BulletScript.cs",
+              "RelativeToolTip": "Assets\\ResourcesVIuLaGuerra\\Scripts\\BulletScript.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T09:22:34.83Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
