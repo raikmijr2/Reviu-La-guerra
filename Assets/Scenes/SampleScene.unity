@@ -494,6 +494,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83e4e6cca11330d4088d729ab4fc9d9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.XRInteractionManager
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
 --- !u!4 &40919616
 Transform:
   m_ObjectHideFlags: 0
@@ -1735,7 +1737,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _monoscopic: 0
   _sharpenType: 0
-  _disableRecording: 0
   _enableDynamicResolution: 0
   minDynamicResolutionScale: 1
   maxDynamicResolutionScale: 1
@@ -1807,10 +1808,6 @@ MonoBehaviour:
   SimultaneousHandsAndControllersEnabled: 0
   _readOnlyWideMotionModeHandPosesEnabled: 0
   wideMotionModeHandPosesEnabled: 0
-  _readOnlyFastMotionModeHandPosesEnabled: 0
-  fastMotionModeHandPosesEnabled: 0
-  _readOnlyWideMotionMode2HandPosesEnabled: 0
-  wideMotionMode2HandPosesEnabled: 0
   dynamicResolutionVersion: 1
 --- !u!114 &114029993
 MonoBehaviour:
@@ -36342,6 +36339,8 @@ MonoBehaviour:
     _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Machete01.prefab
   - _gameObject: {fileID: 534190957}
     _prefab: Assets/ResourcesVIuLaGuerra/Casas/casa_fbx_v13.fbx
+  - _gameObject: {fileID: 1765317547}
+    _prefab: Assets/3D models/Personatges/Enemies/zombie_v1/zombie_v1.fbx
 --- !u!4 &1296725260
 Transform:
   m_ObjectHideFlags: 11
@@ -51030,6 +51029,80 @@ MeshFilter:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3943913426216500942, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
   m_PrefabInstance: {fileID: 1922245647}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1765317546
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 40.15378
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 40.15378
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 40.15378
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.98472
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -13.96
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.043295056
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.04329513
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7057802
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.70577997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -187.021
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+      propertyPath: m_Name
+      value: zombie_v1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+--- !u!1 &1765317547 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b1497a4073e30413f95df8e603e4ab61, type: 3}
+  m_PrefabInstance: {fileID: 1765317546}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1771715074 stripped
 GameObject:
@@ -69037,3 +69110,4 @@ SceneRoots:
   - {fileID: 2494619755476974490}
   - {fileID: 1296725260}
   - {fileID: 534190956}
+  - {fileID: 1765317546}
