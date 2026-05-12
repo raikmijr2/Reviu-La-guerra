@@ -148,14 +148,15 @@ public class ZombieScript : MonoBehaviour
         currentLife -= damage;
         if (currentLife <= 0)
         {
-            Die();
+            StartCoroutine(Die());
         }
     }
-    private void Die()
+    private IEnumerator Die()
     {
-        //isDead = true;
-        //animator.SetTrigger("Die");
-        //agent.isStopped = true;
+        isDead = true;
+        animator.SetTrigger("Die");
+        agent.isStopped = true;
+        yield return new WaitForSeconds(3f);
         Destroy(gameObject);
     }
 }
