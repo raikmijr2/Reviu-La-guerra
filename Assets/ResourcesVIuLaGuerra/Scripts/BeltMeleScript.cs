@@ -16,8 +16,9 @@ public class BeltMeleScript : MonoBehaviour
             mele.isInserted = false;
             mele.rb.isKinematic = false;
             mele = null;
-        }else if (gunScript != null && gunScript.isGrabbed)
+        }else if (gunScript != null && gunScript.grabInteractable != null && gunScript.grabInteractable.State == Oculus.Interaction.InteractableState.Select)
         {
+            gunScript.enabled = true;
             gunScript.ResetShootPoint();
             gunScript.transform.SetParent(null);
             gunScript.isInserted = false;
