@@ -120,7 +120,11 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
+<<<<<<< Updated upstream
   controlID: 143
+=======
+  controlID: 57
+>>>>>>> Stashed changes
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -146,7 +150,11 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
+<<<<<<< Updated upstream
   controlID: 144
+=======
+  controlID: 58
+>>>>>>> Stashed changes
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -227,7 +235,11 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
+<<<<<<< Updated upstream
   controlID: 102
+=======
+  controlID: 18
+>>>>>>> Stashed changes
   draggingID: 0
 --- !u!114 &10
 MonoBehaviour:
@@ -306,7 +318,11 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
+<<<<<<< Updated upstream
   controlID: 40
+=======
+  controlID: 78
+>>>>>>> Stashed changes
   draggingID: 0
 --- !u!114 &13
 MonoBehaviour:
@@ -1387,9 +1403,15 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
+<<<<<<< Updated upstream
     m_Target: {x: 97.11896, y: 1.0427879, z: -105.56582}
     speed: 2
     m_Value: {x: 97.11896, y: 1.0427879, z: -105.56582}
+=======
+    m_Target: {x: 0.5817375, y: 0.843173, z: -13.186889}
+    speed: 2
+    m_Value: {x: 0.5817375, y: 0.843173, z: -13.186889}
+>>>>>>> Stashed changes
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1435,6 +1457,7 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
+<<<<<<< Updated upstream
     m_Target: {x: -0.23328096, y: 0.2995197, z: -0.07578158, w: -0.9220229}
     speed: 2
     m_Value: {x: -0.23339427, y: 0.29813617, z: -0.07543153, w: -0.9224707}
@@ -1442,6 +1465,15 @@ MonoBehaviour:
     m_Target: 130.04514
     speed: 2
     m_Value: 130.04514
+=======
+    m_Target: {x: -0.21551651, y: 0.1738159, z: -0.039016433, w: -0.96011406}
+    speed: 2
+    m_Value: {x: -0.21695639, y: 0.17375714, z: -0.039277103, w: -0.95978945}
+  m_Size:
+    m_Target: 6.55732
+    speed: 2
+    m_Value: 6.55732
+>>>>>>> Stashed changes
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1733,16 +1765,23 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
+<<<<<<< Updated upstream
       scrollPos: {x: 0, y: 3721}
+=======
+      scrollPos: {x: 0, y: 0}
+>>>>>>> Stashed changes
       m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
       - m_Data: -1960
       - m_Data: -1310
+<<<<<<< Updated upstream
       - m_Data: 63264
       - m_Data: 65938
       - m_Data: 68960
+=======
+>>>>>>> Stashed changes
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1836,6 +1875,7 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
+<<<<<<< Updated upstream
     - m_Data: 124006
     m_LastClickedID:
       m_Data: 124006
@@ -1850,6 +1890,18 @@ MonoBehaviour:
     - m_Data: 123908
     - m_Data: 124002
     - m_Data: 124006
+=======
+    - m_Data: 87352
+    m_LastClickedID:
+      m_Data: 87352
+    m_ExpandedIDs:
+    - m_Data: 0
+    - m_Data: 80946
+    - m_Data: 87310
+    - m_Data: 87354
+    - m_Data: 87356
+    - m_Data: 87358
+>>>>>>> Stashed changes
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -1915,7 +1967,11 @@ MonoBehaviour:
   m_ListAreaState:
     m_SelectedInstanceIDs: []
     m_LastClickedInstanceID: 0
+<<<<<<< Updated upstream
     m_HadKeyboardFocusLastEvent: 1
+=======
+    m_HadKeyboardFocusLastEvent: 0
+>>>>>>> Stashed changes
     m_ExpandedInstanceIDs:
     - m_Data: 477842
     - m_Data: 83188
