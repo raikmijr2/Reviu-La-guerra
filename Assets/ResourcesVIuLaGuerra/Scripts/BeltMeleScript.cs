@@ -55,6 +55,7 @@ public class BeltMeleScript : MonoBehaviour
                 gun.transform.rotation = slotGun.rotation * Quaternion.Euler(170, 0, 0);
                 gun.isInserted = true;
                 gun.rb.isKinematic = true;
+                gun.enabled = false;
             }
         }
     }
