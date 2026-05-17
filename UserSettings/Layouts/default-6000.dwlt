@@ -466,7 +466,7 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: overlay-toolbar__top
-      displayed: 0
+      displayed: 1
       id: Services/AI
       index: 5
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
@@ -508,8 +508,8 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 1
       containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Layout
+      displayed: 0
+      id: Editor Utility/Quality
       index: 1
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -522,8 +522,8 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 1
       containerId: overlay-toolbar__top
-      displayed: 0
-      id: Editor Utility/Quality
+      displayed: 1
+      id: Editor Controls/Layout
       index: 2
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -609,12 +609,12 @@ MonoBehaviour:
       displayed: 1
       id: Play Mode Controls
       index: 0
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":-911.0,"y":-36.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":3,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
       collapsed: 0
-      snapOffset: {x: 0, y: 0}
+      snapOffset: {x: -911, y: -36}
       snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
+      snapCorner: 3
       layout: 4
       size: {x: 0, y: 0}
       sizeOverridden: 0
@@ -1385,9 +1385,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0.07170802, y: 2.0877585, z: -21.275965}
+    m_Target: {x: -1.5914254, y: 0.28733823, z: -14.832757}
     speed: 2
-    m_Value: {x: -1.3221773, y: -3.7261019, z: -0.9675609}
+    m_Value: {x: 0.07170802, y: 2.0877585, z: -21.275965}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1433,13 +1433,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.15117714, y: -0.8100913, z: 0.23808493, w: 0.5140681}
+    m_Target: {x: -0.12431308, y: 0.1605924, z: -0.020392397, w: -0.9789537}
     speed: 2
-    m_Value: {x: -0.1392898, y: 0.03029355, z: -0.004263181, w: -0.98978144}
+    m_Value: {x: -0.15117314, y: 0.81006986, z: -0.23807862, w: -0.51405454}
   m_Size:
-    m_Target: 2.3081536
+    m_Target: 3.1398227
     speed: 2
-    m_Value: 8.4536085
+    m_Value: 2.3081536
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1628,22 +1628,22 @@ MonoBehaviour:
       x: 0
       y: 21
       width: 849
-      height: 354
-    m_Scale: {x: 0.32777777, y: 0.32777777}
-    m_Translation: {x: 424.49997, y: 177}
+      height: 350
+    m_Scale: {x: 0.32407406, y: 0.32407406}
+    m_Translation: {x: 424.5, y: 174.99998}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -1295.0847
+      x: -1309.8857
       y: -540
-      width: 2590.1694
+      width: 2619.7715
       height: 1080
     m_MinimalGUI: 1
-  m_defaultScale: 0.32777777
-  m_LastWindowPixelSize: {x: 849, y: 375}
+  m_defaultScale: 0.32407406
+  m_LastWindowPixelSize: {x: 849, y: 371}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -1839,8 +1839,9 @@ MonoBehaviour:
       m_Data: 114440
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 116770
-    - m_Data: 116772
+    - m_Data: 82998
+    - m_Data: 83000
+    - m_Data: 83002
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1873,8 +1874,9 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 116770
-    - m_Data: 116772
+    - m_Data: 82998
+    - m_Data: 83000
+    - m_Data: 83002
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
