@@ -18535,8 +18535,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< HEAD
-=======
+
 --- !u!1 &506807692 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b1b71ca108c24415e99bbe535367b3b9, type: 3}
@@ -18652,7 +18651,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
->>>>>>> 246fb96068bb7ce2fc866f1e7aa658b875769b44
+
 --- !u!1 &508989051
 GameObject:
   m_ObjectHideFlags: 0
@@ -49547,13 +49546,7 @@ MonoBehaviour:
     _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Machete01.prefab
   - _gameObject: {fileID: 534190957}
     _prefab: Assets/ResourcesVIuLaGuerra/Casas/casa_fbx_v13.fbx
-<<<<<<< HEAD
-  - _gameObject: {fileID: 37473228}
-    _prefab: Assets/3D models/Personatges/Enemies/zombie_v1/Exports correctes/zombieModelAnim.fbx
-=======
-  - _gameObject: {fileID: 1450503263}
-    _prefab: Assets/3D models/Personatges/Enemies/zombie_v1/zombieModelAnim.fbx
->>>>>>> 246fb96068bb7ce2fc866f1e7aa658b875769b44
+
 --- !u!4 &1296725260
 Transform:
   m_ObjectHideFlags: 11
@@ -90794,8 +90787,4 @@ SceneRoots:
   - {fileID: 2494619755476974490}
   - {fileID: 1296725260}
   - {fileID: 534190956}
-<<<<<<< HEAD
-  - {fileID: 1162079085}
-=======
-  - {fileID: 1450503262}
->>>>>>> 246fb96068bb7ce2fc866f1e7aa658b875769b44
+
