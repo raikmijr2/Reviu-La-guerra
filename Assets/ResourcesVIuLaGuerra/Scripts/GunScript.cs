@@ -148,8 +148,8 @@ public class GunScript : MonoBehaviour
         if (Physics.Raycast(shootPoint.position, shootPoint.forward, out hit, range))
         {
             Debug.Log("Hit: " + hit.collider.name);
-            TrailRenderer trail = Instantiate(bulletTrail, shootPoint.position, Quaternion.identity);
-            StartCoroutine(DrawTrail(trail, hit));
+            //TrailRenderer trail = Instantiate(bulletTrail, shootPoint.position, Quaternion.identity);
+            //StartCoroutine(DrawTrail(trail, hit));
 
             ZombieScript zombie = hit.collider.GetComponent<ZombieScript>();
             if (zombie != null)

@@ -112,17 +112,21 @@ public class ZombieScript : MonoBehaviour
     }
     private void Chase()
     {
-        float distance = Vector3.Distance(transform.position, player.position);
+        if (!isDead)
+        {
+            float distance = Vector3.Distance(transform.position, player.position);
         if (distance <= chaseRange)
         {
             isChasing = true;
             StopCurrentRoutine();
-            
+            animator.SetBool("isChasing", isChasing);
             agent.SetDestination(player.position);
         }
         else
         {
+            animator.SetBool("isChasing", isChasing);
             isChasing = false;
+        }
         }
     }
     public void TryApplyDamageToPlayer()
@@ -150,12 +154,22 @@ public class ZombieScript : MonoBehaviour
         {
             StartCoroutine(Die());
         }
+        else
+        {
+            animator.SetTrigger("Hit");
+        }
+        
     }
     private IEnumerator Die()
     {
+        isAttacking = false;
+        isChasing = false;
         isDead = true;
-        animator.SetTrigger("Die");
+        animator.SetBool("isAttacking", isAttacking);
+        animator.SetBool("isChasing", isChasing);
+        animator.SetBool("isDead", true);
         agent.isStopped = true;
+        agent.velocity = Vector3.zero; 
         yield return new WaitForSeconds(3f);
         Destroy(gameObject);
     }
