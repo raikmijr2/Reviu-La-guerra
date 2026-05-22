@@ -9,6 +9,7 @@ public class ZombieScript : MonoBehaviour
     private Transform player;
     public float currentLife;
     public float speed;
+    public float speedChasing = 1.25f;
     public float maxLife = 3;
     private bool isAttacking = false;
     private bool isDead = false;
@@ -18,9 +19,9 @@ public class ZombieScript : MonoBehaviour
     private Animator animator;
     private Coroutine currentMovementRoutine;
     private bool isChasing = false;
+    private bool hasEnteredAttackAnim = false;
     public float chaseRange = 6f;
-    public float attackDistance = 0.5f;
-    private Rigidbody rb;
+    public float attackDistance = 2.5f;
     private float currentVelocity;
     public enum movementType { 
         statico, 
@@ -33,8 +34,7 @@ public class ZombieScript : MonoBehaviour
         selectedMovement = (int)movementTypeSelected;
         agent = GetComponent<NavMeshAgent>();
         animator = GetComponent<Animator>();
-        rb = GetComponent<Rigidbody>();
-        agent.speed = speed *1.5f;
+        agent.stoppingDistance = attackDistance;
         if (movementTypeSelected == movementType.randomMovement)
         {
             StartRandomRoutine();
@@ -46,8 +46,8 @@ public class ZombieScript : MonoBehaviour
     void Update()
     {
         attack();
-
-        currentVelocity = rb.linearVelocity.magnitude;
+        
+        currentVelocity = agent.velocity.magnitude;
         animator.SetFloat("Velocity", currentVelocity);
         if (movementTypeSelected == movementType.randomMovement && !isAttacking && !isChasing && currentMovementRoutine == null)
         {
@@ -57,14 +57,26 @@ public class ZombieScript : MonoBehaviour
     }
     private void attack()
     {
-        if(agent.remainingDistance <= attackDistance) {
-            isAttacking = true;
-            animator.SetBool("isAttacking", isAttacking);
-        }
-        else
+        if (!isAttacking && isChasing && Vector3.Distance(transform.position, player.position) <= attackDistance)
         {
-            isAttacking = false;
-            animator.SetBool("isAttacking", isAttacking);
+            isAttacking = true;
+            hasEnteredAttackAnim = false;
+            agent.isStopped = true;
+            animator.SetBool("isAttacking", true);
+        }
+
+        if (isAttacking)
+        {
+            if (animator.GetCurrentAnimatorStateInfo(0).IsName("Z_Attack"))
+                hasEnteredAttackAnim = true;
+
+            if (hasEnteredAttackAnim && !animator.GetCurrentAnimatorStateInfo(0).IsName("Z_Attack"))
+            {
+                isAttacking = false;
+                hasEnteredAttackAnim = false;
+                agent.isStopped = false;
+                animator.SetBool("isAttacking", false);
+            }
         }
     }
     private void StartRandomRoutine()
@@ -112,21 +124,23 @@ public class ZombieScript : MonoBehaviour
     }
     private void Chase()
     {
-        if (!isDead)
+        if (!isDead && !isAttacking)
         {
             float distance = Vector3.Distance(transform.position, player.position);
-        if (distance <= chaseRange)
-        {
-            isChasing = true;
-            StopCurrentRoutine();
-            animator.SetBool("isChasing", isChasing);
-            agent.SetDestination(player.position);
-        }
-        else
-        {
-            animator.SetBool("isChasing", isChasing);
-            isChasing = false;
-        }
+            if (distance <= chaseRange)
+            {
+                agent.speed = speedChasing;
+                isChasing = true;
+                StopCurrentRoutine();
+                animator.SetBool("isChasing", isChasing);
+                agent.SetDestination(player.position);
+            }
+            else
+            {
+                agent.speed = speed;
+                isChasing = false;
+                animator.SetBool("isChasing", isChasing);
+            }
         }
     }
     public void TryApplyDamageToPlayer()
