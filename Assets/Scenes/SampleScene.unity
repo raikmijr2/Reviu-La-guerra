@@ -3100,6 +3100,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -7421,6 +7422,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -8614,6 +8616,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 0
   chaseRange: 8
@@ -14524,6 +14527,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -18518,6 +18522,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 0
+  speedChasing: 1.25
   maxLife: 3
   movementTypeSelected: 0
   chaseRange: 6
@@ -18887,7 +18892,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: df4722778af343f44bd2646c621ca68f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.82
+      value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: df4722778af343f44bd2646c621ca68f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -30555,6 +30560,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -31085,6 +31091,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -38371,6 +38378,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -39142,6 +39150,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -45592,6 +45601,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -49405,6 +49415,8 @@ MonoBehaviour:
     _prefab: Assets/ResourcesVIuLaGuerra/Casas/casa_fbx_v13.fbx
   - _gameObject: {fileID: 1777546525}
     _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Zombie/zombieModelAnim 1.prefab
+  - _gameObject: {fileID: 1748615606}
+    _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Zombie/zombieModelAnim 1.prefab
 --- !u!4 &1296725260
 Transform:
   m_ObjectHideFlags: 11
@@ -51735,6 +51747,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -56309,6 +56322,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -57075,6 +57089,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -57506,6 +57521,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -57756,6 +57772,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -58416,6 +58433,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 0
   chaseRange: 8
@@ -64310,6 +64328,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -68815,6 +68834,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 1.5
+  speedChasing: 1.25
   maxLife: 0
   movementTypeSelected: 1
   chaseRange: 8
@@ -68823,6 +68843,76 @@ MonoBehaviour:
 Transform:
   m_CorrespondingSourceObject: {fileID: 578376449398627443, guid: 6dc4cf4496348884d8ee27743ae38562, type: 3}
   m_PrefabInstance: {fileID: 1646689044}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1748615605
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.2870018
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.67999965
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -12.543
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_Name
+      value: zombieModelAnim 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840868697502066622, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: attackDistance
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9057834689190312421, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_StoppingDistance
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+--- !u!1 &1748615606 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+  m_PrefabInstance: {fileID: 1748615605}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1751242299 stripped
 Transform:
@@ -89991,6 +90081,18 @@ PrefabInstance:
       propertyPath: m_ApplyRootMotion
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7840868697502066622, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: speed
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840868697502066622, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: attackDistance
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9057834689190312421, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_StoppingDistance
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -90651,3 +90753,4 @@ SceneRoots:
   - {fileID: 1296725260}
   - {fileID: 534190956}
   - {fileID: 3735320817284234494}
+  - {fileID: 1748615605}

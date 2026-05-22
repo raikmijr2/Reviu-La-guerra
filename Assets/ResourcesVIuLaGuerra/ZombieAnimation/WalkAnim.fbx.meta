@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 52b25a0c82cdcf447a9d5af5fbdef282
+guid: b62c75e2ec0152c41bcda112775910ae
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -35,7 +35,7 @@ ModelImporter:
       takeName: Armature|mixamo.com
       internalID: -4572650651892053679
       firstFrame: 0
-      lastFrame: 19
+      lastFrame: 46
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -505,11 +505,7 @@ ModelImporter:
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
-<<<<<<< HEAD
   lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-=======
-  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 88cba322c4d80e941a93dcd093d7ed1d, type: 3}
->>>>>>> 246fb96068bb7ce2fc866f1e7aa658b875769b44
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
   humanoidOversampling: 1
