@@ -935,101 +935,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!1 &37473228 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-  m_PrefabInstance: {fileID: 1162079085}
-  m_PrefabAsset: {fileID: 0}
---- !u!136 &37473231
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37473228}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2.0427144
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.9857267, z: 0}
---- !u!195 &37473232
-NavMeshAgent:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37473228}
-  m_Enabled: 1
-  m_AgentTypeID: 0
-  m_Radius: 0.5
-  m_Speed: 2.25
-  m_Acceleration: 4
-  avoidancePriority: 50
-  m_AngularSpeed: 120
-  m_StoppingDistance: 0
-  m_AutoTraverseOffMeshLink: 1
-  m_AutoBraking: 0
-  m_AutoRepath: 1
-  m_Height: 2
-  m_BaseOffset: 0
-  m_WalkableMask: 4294967295
-  m_ObstacleAvoidanceType: 4
---- !u!114 &37473233
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37473228}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc3352eea56636249a0acde663eb9a32, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
-  currentLife: 0
-  speed: 1
-  maxLife: 5
-  movementTypeSelected: 1
-  chaseRange: 8
-  attackDistance: 0.5
---- !u!54 &37473234
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 37473228}
-  serializedVersion: 5
-  m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 96
-  m_CollisionDetection: 0
 --- !u!1 &37582600
 GameObject:
   m_ObjectHideFlags: 0
@@ -44781,83 +44686,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1874102174}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1162079085
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.5640034
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.666
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -10.357661
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_Name
-      value: zombieModelAnim
-      objectReference: {fileID: 0}
-    - target: {fileID: 5866666021909216657, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_Controller
-      value: 
-      objectReference: {fileID: 9100000, guid: 2ef8e6599b7f9934e8ff0d64c5325a1f, type: 2}
-    - target: {fileID: 5866666021909216657, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      propertyPath: m_ApplyRootMotion
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 37473233}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 37473232}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 37473231}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 37473234}
-  m_SourcePrefab: {fileID: 100100000, guid: bf2ac377ce07aa64c8f60f6cf2e759c7, type: 3}
 --- !u!1 &1162359402
 GameObject:
   m_ObjectHideFlags: 0
@@ -49575,8 +49403,8 @@ MonoBehaviour:
     _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Machete01.prefab
   - _gameObject: {fileID: 534190957}
     _prefab: Assets/ResourcesVIuLaGuerra/Casas/casa_fbx_v13.fbx
-  - _gameObject: {fileID: 37473228}
-    _prefab: Assets/3D models/Personatges/Enemies/zombie_v1/Exports correctes/zombieModelAnim.fbx
+  - _gameObject: {fileID: 1777546525}
+    _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Zombie/zombieModelAnim 1.prefab
 --- !u!4 &1296725260
 Transform:
   m_ObjectHideFlags: 11
@@ -69650,6 +69478,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1774478056}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1777546525 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+  m_PrefabInstance: {fileID: 3735320817284234494}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1782492963
 GameObject:
   m_ObjectHideFlags: 0
@@ -90102,6 +89935,67 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1001 &3735320817284234494
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.7453507
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.6799995
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -13.107285
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 79852178780634686, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_Name
+      value: zombieModelAnim
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339834583223067716, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
 --- !u!82 &3902586903747148966
 AudioSource:
   m_ObjectHideFlags: 0
@@ -90756,4 +90650,4 @@ SceneRoots:
   - {fileID: 2494619755476974490}
   - {fileID: 1296725260}
   - {fileID: 534190956}
-  - {fileID: 1162079085}
+  - {fileID: 3735320817284234494}
