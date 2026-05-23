@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: df4722778af343f44bd2646c621ca68f
+guid: bdc035d44bd9e453fb8930ef403c4e42
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plantes_mtl
+    second: {fileID: 2100000, guid: fc783c638f582464c8e6d8d33ffa4624, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
