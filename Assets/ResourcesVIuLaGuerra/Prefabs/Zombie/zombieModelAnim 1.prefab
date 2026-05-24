@@ -60,6 +60,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 2ef8e6599b7f9934e8ff0d64c5325a1f, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 88cba322c4d80e941a93dcd093d7ed1d, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -92,8 +96,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
-  speed: 1
-  maxLife: 3
+  speed: 0.75
+  speedChasing: 1.25
+  maxLife: 5
   movementTypeSelected: 1
   chaseRange: 6
   attackDistance: 2.5

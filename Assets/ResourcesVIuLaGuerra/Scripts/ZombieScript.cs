@@ -20,6 +20,8 @@ public class ZombieScript : MonoBehaviour
     private Coroutine currentMovementRoutine;
     private bool isChasing = false;
     private bool hasEnteredAttackAnim = false;
+    private bool isHit = false;
+    private bool hasEnteredHitAnim = false;
     public float chaseRange = 6f;
     public float attackDistance = 2.5f;
     private float currentVelocity;
@@ -45,7 +47,9 @@ public class ZombieScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (isDead) return;
         attack();
+        HandleHit();
         
         currentVelocity = agent.velocity.magnitude;
         animator.SetFloat("Velocity", currentVelocity);
@@ -54,6 +58,25 @@ public class ZombieScript : MonoBehaviour
             StartRandomRoutine();
         }
         Chase();
+    }
+    private void HandleHit()
+    {
+        if (isHit)
+        {
+            agent.isStopped = true;
+
+            if (animator.GetCurrentAnimatorStateInfo(0).IsName("Scene"))
+                hasEnteredHitAnim = true;
+
+            if (hasEnteredHitAnim && !animator.GetCurrentAnimatorStateInfo(0).IsName("Scene"))
+            {
+                isHit = false;
+                hasEnteredHitAnim = false;
+                animator.SetBool("isHit", false);
+                if (!isAttacking)
+                    agent.isStopped = false;
+            }
+        }
     }
     private void attack()
     {
@@ -77,6 +100,8 @@ public class ZombieScript : MonoBehaviour
                 agent.isStopped = false;
                 animator.SetBool("isAttacking", false);
             }
+
+            
         }
     }
     private void StartRandomRoutine()
@@ -145,12 +170,16 @@ public class ZombieScript : MonoBehaviour
     }
     public void TryApplyDamageToPlayer()
     {
-        if (player == null) return;
-        float distance = Vector3.Distance(transform.position, player.position);
-        if (distance <= attackDistance)
+        if (isDead) return;
+        Collider[] hits = Physics.OverlapSphere(transform.position, 2f);
+        foreach (Collider hit in hits)
         {
-            player.GetComponent<DamageReceiveScript>().ReceiveDamage(1);
-            
+            DamageReceiveScript dmg = hit.GetComponent<DamageReceiveScript>();
+            if (dmg != null)
+            {
+                dmg.ReceiveDamage(25);
+                break;
+            }
         }
     }
    
@@ -163,6 +192,7 @@ public class ZombieScript : MonoBehaviour
     }
     public void TakeDamage(int damage)
     {
+        if (isDead) return;
         currentLife -= damage;
         if (currentLife <= 0)
         {
@@ -170,7 +200,9 @@ public class ZombieScript : MonoBehaviour
         }
         else
         {
-            animator.SetTrigger("Hit");
+            isHit = true;
+        hasEnteredHitAnim = false;
+        animator.SetBool("isHit", true);
         }
         
     }
@@ -178,13 +210,15 @@ public class ZombieScript : MonoBehaviour
     {
         isAttacking = false;
         isChasing = false;
+        isHit = false;
         isDead = true;
+        StopCurrentRoutine();
         animator.SetBool("isAttacking", isAttacking);
         animator.SetBool("isChasing", isChasing);
         animator.SetBool("isDead", true);
         agent.isStopped = true;
         agent.velocity = Vector3.zero; 
-        yield return new WaitForSeconds(3f);
+        yield return new WaitForSeconds(4f);
         Destroy(gameObject);
     }
 }

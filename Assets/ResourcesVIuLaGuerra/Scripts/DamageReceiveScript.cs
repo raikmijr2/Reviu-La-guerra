@@ -1,9 +1,10 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DamageReceiveScript : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private float maxLife = 3f;
+    private float maxLife = 100f;
     private float currentLife;
     void Start()
     {
@@ -20,7 +21,7 @@ public class DamageReceiveScript : MonoBehaviour
         currentLife -= damage;
         if (currentLife <= 0)
         {
-            Destroy(gameObject);
+            SceneManager.LoadScene("Lost");
         }
     }
 }

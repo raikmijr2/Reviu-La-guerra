@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Lost.unity
+    guid: decbe293feae410409f96c2f62f2e941
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 68a5d1099dbc83b41a98bfdea596464c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
