@@ -19796,8 +19796,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 441550830}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -40.59, y: 1.89, z: -2.87}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -40.553673, y: -4.44, z: 7.1799994}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -19828,7 +19828,7 @@ Transform:
   - {fileID: 567796937}
   - {fileID: 622169867}
   - {fileID: 1808737093}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &443883602
 GameObject:
@@ -20969,19 +20969,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.72
+      value: -3.6836746
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.53
+      value: -1.7999997
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 91.05026
+      value: 101.100266
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -20989,7 +20989,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -20997,7 +20997,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -21023,6 +21023,11 @@ PrefabInstance:
 --- !u!1 &478933905 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
+  m_PrefabInstance: {fileID: 478933904}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &478933908 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
   m_PrefabInstance: {fileID: 478933904}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &480445834
@@ -21509,6 +21514,10 @@ PrefabInstance:
     - target: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
       propertyPath: m_Name
       value: zombieModelAnim 1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29519,8 +29528,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 683074660}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.01421, y: 4.50466, z: 54.0339}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -12.977884, y: -1.8253398, z: 64.0839}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -29550,7 +29559,7 @@ Transform:
   - {fileID: 1125560888}
   - {fileID: 1407052333}
   - {fileID: 887272177}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &683179792
 GameObject:
@@ -29589,19 +29598,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.73
+      value: -5.6936746
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.53
+      value: -1.7999997
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 91.05026
+      value: 101.100266
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -29609,7 +29618,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -29617,7 +29626,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -29643,6 +29652,11 @@ PrefabInstance:
 --- !u!1 &686120536 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
+  m_PrefabInstance: {fileID: 686120535}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &686120539 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
   m_PrefabInstance: {fileID: 686120535}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &687675060
@@ -33042,19 +33056,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.16878639
+      value: 0.20511185
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.53
+      value: -1.7999997
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 91.05026
+      value: 101.100266
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -33062,7 +33076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -33070,7 +33084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -33096,6 +33110,11 @@ PrefabInstance:
 --- !u!1 &746296779 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
+  m_PrefabInstance: {fileID: 746296778}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &746296782 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
   m_PrefabInstance: {fileID: 746296778}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &746859979 stripped
@@ -41196,19 +41215,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.31
+      value: 8.346326
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.38657
+      value: 0.056570053
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -12.78
+      value: -2.7300005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -41216,7 +41235,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
       propertyPath: m_LocalRotation.y
@@ -41250,6 +41269,11 @@ PrefabInstance:
 --- !u!1 &910766094 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
+  m_PrefabInstance: {fileID: 910766093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &910766097 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 542f4367d4cf349dd8a177adc4f9b97a, type: 3}
   m_PrefabInstance: {fileID: 910766093}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &911147361
@@ -45845,8 +45869,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1003138546}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 40.4, y: 2.22, z: -12.66}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 40.436325, y: -4.1099997, z: -2.6100006}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -45865,7 +45889,7 @@ Transform:
   - {fileID: 2050459562}
   - {fileID: 1133518405}
   - {fileID: 1209884710}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!1 &1003282826
 GameObject:
@@ -54175,7 +54199,7 @@ Transform:
   m_GameObject: {fileID: 1181108885}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 8.8, y: 2.22, z: -47.1}
+  m_LocalPosition: {x: 8.836326, y: -4.1099997, z: -37.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -54186,7 +54210,7 @@ Transform:
   - {fileID: 576594028}
   - {fileID: 1727748401}
   - {fileID: 796727634}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1182138507
 PrefabInstance:
@@ -55924,19 +55948,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.31
+      value: 8.346326
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.38657
+      value: 0.056570053
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -12.779992
+      value: -2.7299929
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -55944,7 +55968,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
       propertyPath: m_LocalRotation.y
@@ -55978,6 +56002,11 @@ PrefabInstance:
 --- !u!1 &1220641793 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
+  m_PrefabInstance: {fileID: 1220641792}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1220641796 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c2b625c9eeed34623b233069ec8300a0, type: 3}
   m_PrefabInstance: {fileID: 1220641792}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1220708893 stripped
@@ -59287,6 +59316,216 @@ MonoBehaviour:
     _prefab: Assets/3D models/Edificis/esquina_madera_gruesa_derecha.fbx
   - _gameObject: {fileID: 1855674564}
     _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/Font/fuente.fbx
+  - _gameObject: {fileID: 1922806416}
+    _prefab: Assets/3D models/carretera/acera_derecha.fbx
+  - _gameObject: {fileID: 1024113618}
+    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
+  - _gameObject: {fileID: 1901870703}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1747097934}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 483733652}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 362502307}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1574058263}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 96012965}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1502092792}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 792350681}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 975066101}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 949455151}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 119421781}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 220398149}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 2143266462}
+    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
+  - _gameObject: {fileID: 148306957}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
+  - _gameObject: {fileID: 2014205755}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
+  - _gameObject: {fileID: 2055282169}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
+  - _gameObject: {fileID: 1387570508}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
+  - _gameObject: {fileID: 504218795}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 2127530058}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 853757900}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 738987809}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 627616089}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 534941767}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1962738457}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 1708099403}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 67360852}
+    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_esquerra.fbx
+  - _gameObject: {fileID: 565791142}
+    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_dret.fbx
+  - _gameObject: {fileID: 2138954718}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 285092475}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 1267585613}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1789298578}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1179985719}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 2145687948}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 1616394847}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 292009754}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 650373500}
+    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
+  - _gameObject: {fileID: 868584658}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
+  - _gameObject: {fileID: 1833140650}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
+  - _gameObject: {fileID: 221081556}
+    _prefab: Assets/3D models/carretera/acera_derecha.fbx
+  - _gameObject: {fileID: 604646420}
+    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
+  - _gameObject: {fileID: 199532021}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 137049590}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 424020234}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1598951918}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 958881129}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 379648921}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1621417298}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 652745965}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 1707691050}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 1182138509}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 2050459563}
+    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
+  - _gameObject: {fileID: 1133518406}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
+  - _gameObject: {fileID: 1209884711}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
+  - _gameObject: {fileID: 2138744934}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 497188336}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 912048733}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1406308610}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 115121358}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 573648026}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 423598727}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 992861889}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 887227759}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 431243306}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 1898603328}
+    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
+  - _gameObject: {fileID: 1617814959}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
+  - _gameObject: {fileID: 655445326}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 992639892}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 1964527989}
+    _prefab: Assets/3D models/Edificis/taulats/taulat_fusta_edificis.fbx
+  - _gameObject: {fileID: 639000740}
+    _prefab: Assets/3D models/Edificis/esquina_madera_fina_derecha.fbx
+  - _gameObject: {fileID: 437819402}
+    _prefab: Assets/3D models/Edificis/esquina_madera_fina_izquierda.fbx
+  - _gameObject: {fileID: 1575527799}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 576594029}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 1727748402}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 796727635}
+    _prefab: Assets/3D models/Edificis/paret_guix.fbx
+  - _gameObject: {fileID: 449889035}
+    _prefab: Assets/3D models/carretera/acera_derecha.fbx
+  - _gameObject: {fileID: 973377306}
+    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
+  - _gameObject: {fileID: 1032300351}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 642861303}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 2123091952}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1297697712}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 2138871350}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 1548782146}
+    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
+  - _gameObject: {fileID: 423974025}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 1077826850}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
+  - _gameObject: {fileID: 1187817576}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 431725924}
+    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
+  - _gameObject: {fileID: 717124493}
+    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
+  - _gameObject: {fileID: 1635574032}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
+  - _gameObject: {fileID: 270132799}
+    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
+  - _gameObject: {fileID: 1503483253}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
+  - _gameObject: {fileID: 1223720767}
+    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
+  - _gameObject: {fileID: 970525107}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 1692771610}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 348170129}
+    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
+  - _gameObject: {fileID: 1469372832}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 778985974}
+    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
+  - _gameObject: {fileID: 746296779}
+    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
+  - _gameObject: {fileID: 478933905}
+    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
+  - _gameObject: {fileID: 1655928346}
+    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
+  - _gameObject: {fileID: 686120536}
+    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
+  - _gameObject: {fileID: 1852560751}
+    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
+  - _gameObject: {fileID: 910766094}
+    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_dret.fbx
+  - _gameObject: {fileID: 1220641793}
+    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_esquerra.fbx
   - _gameObject: {fileID: 1922245649}
     _prefab: Packages/com.meta.xr.sdk.interaction.ovr/Runtime/Prefabs/OVRInteractionComprehensive.prefab
   - _gameObject: {fileID: 1029050556}
@@ -59889,216 +60128,10 @@ MonoBehaviour:
     _prefab: Assets/3D models/carretera/carretera.fbx
   - _gameObject: {fileID: 695280394}
     _prefab: Assets/3D models/carretera/carretera.fbx
-  - _gameObject: {fileID: 1922806416}
-    _prefab: Assets/3D models/carretera/acera_derecha.fbx
-  - _gameObject: {fileID: 1024113618}
-    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
-  - _gameObject: {fileID: 1901870703}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1747097934}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 483733652}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 362502307}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1574058263}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 96012965}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1502092792}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 792350681}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 975066101}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 949455151}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 119421781}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 220398149}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 2143266462}
-    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
-  - _gameObject: {fileID: 148306957}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
-  - _gameObject: {fileID: 2014205755}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
-  - _gameObject: {fileID: 2055282169}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
-  - _gameObject: {fileID: 1387570508}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
-  - _gameObject: {fileID: 504218795}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 2127530058}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 853757900}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 738987809}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 627616089}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 534941767}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1962738457}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 1708099403}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 67360852}
-    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_esquerra.fbx
-  - _gameObject: {fileID: 565791142}
-    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_dret.fbx
-  - _gameObject: {fileID: 2138954718}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 285092475}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 1267585613}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1789298578}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1179985719}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 2145687948}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 1616394847}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 292009754}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 650373500}
-    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
-  - _gameObject: {fileID: 868584658}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
-  - _gameObject: {fileID: 1833140650}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
-  - _gameObject: {fileID: 221081556}
-    _prefab: Assets/3D models/carretera/acera_derecha.fbx
-  - _gameObject: {fileID: 604646420}
-    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
-  - _gameObject: {fileID: 199532021}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 137049590}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 424020234}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1598951918}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 958881129}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 379648921}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1621417298}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 652745965}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 1707691050}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 1182138509}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 2050459563}
-    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
-  - _gameObject: {fileID: 1133518406}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
-  - _gameObject: {fileID: 1209884711}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
-  - _gameObject: {fileID: 2138744934}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 497188336}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 912048733}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1406308610}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 115121358}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 573648026}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 423598727}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 992861889}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 887227759}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 431243306}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 1898603328}
-    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
-  - _gameObject: {fileID: 1617814959}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
-  - _gameObject: {fileID: 655445326}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 992639892}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 1964527989}
-    _prefab: Assets/3D models/Edificis/taulats/taulat_fusta_edificis.fbx
-  - _gameObject: {fileID: 639000740}
-    _prefab: Assets/3D models/Edificis/esquina_madera_fina_derecha.fbx
-  - _gameObject: {fileID: 437819402}
-    _prefab: Assets/3D models/Edificis/esquina_madera_fina_izquierda.fbx
-  - _gameObject: {fileID: 1575527799}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 576594029}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 1727748402}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 796727635}
-    _prefab: Assets/3D models/Edificis/paret_guix.fbx
-  - _gameObject: {fileID: 449889035}
-    _prefab: Assets/3D models/carretera/acera_derecha.fbx
-  - _gameObject: {fileID: 973377306}
-    _prefab: Assets/3D models/carretera/acera_izquierda.fbx
-  - _gameObject: {fileID: 1032300351}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 642861303}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 2123091952}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1297697712}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 2138871350}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 1548782146}
-    _prefab: Assets/3D models/Edificis/paret_pedra.fbx
-  - _gameObject: {fileID: 423974025}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 1077826850}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_esquerra.fbx
-  - _gameObject: {fileID: 1187817576}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 431725924}
-    _prefab: Assets/3D models/Edificis/cantonada_pedra_dreta.fbx
-  - _gameObject: {fileID: 717124493}
-    _prefab: Assets/3D models/Edificis/porta_pedra_fosca.fbx
-  - _gameObject: {fileID: 1635574032}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_derecha.fbx
-  - _gameObject: {fileID: 270132799}
-    _prefab: Assets/3D models/Edificis/barandilla_oscura_izquierda.fbx
-  - _gameObject: {fileID: 1503483253}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_dret.fbx
-  - _gameObject: {fileID: 1223720767}
-    _prefab: Assets/3D models/Edificis/taulat_casa_pedra_esquerra.fbx
-  - _gameObject: {fileID: 970525107}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 1692771610}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 348170129}
-    _prefab: Assets/3D models/Edificis/finestra_casa_pedra_llarga.fbx
-  - _gameObject: {fileID: 1469372832}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 778985974}
-    _prefab: Assets/3D models/Edificis/finestra_pedra.fbx
-  - _gameObject: {fileID: 746296779}
-    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
-  - _gameObject: {fileID: 478933905}
-    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
-  - _gameObject: {fileID: 1655928346}
-    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
-  - _gameObject: {fileID: 686120536}
-    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
-  - _gameObject: {fileID: 1852560751}
-    _prefab: Assets/3D models/Edificis/suport_balco_fusta.fbx
-  - _gameObject: {fileID: 910766094}
-    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_dret.fbx
-  - _gameObject: {fileID: 1220641793}
-    _prefab: Assets/3D models/Edificis/taulats/taulat_rajoles_esquerra.fbx
+  - _gameObject: {fileID: 1886510526}
+    _prefab: Assets/3D models/Props/pistola/pistola_v1_low.fbx
+  - _gameObject: {fileID: 1932482372}
+    _prefab: Assets/ResourcesVIuLaGuerra/Prefabs/pistol/PistolaV3.prefab
 --- !u!4 &1296725260
 Transform:
   m_ObjectHideFlags: 11
@@ -68973,7 +69006,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1518458288}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &1518458291
 Camera:
   m_ObjectHideFlags: 0
@@ -77523,19 +77556,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.5
+      value: -1.4636745
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.53
+      value: -1.7999997
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 91.05026
+      value: 101.100266
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -77543,7 +77576,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -77551,7 +77584,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -77577,6 +77610,11 @@ PrefabInstance:
 --- !u!1 &1655928346 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
+  m_PrefabInstance: {fileID: 1655928345}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1655928349 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
   m_PrefabInstance: {fileID: 1655928345}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1658622402
@@ -83211,6 +83249,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombieModelAnim 1
       objectReference: {fileID: 0}
+    - target: {fileID: 743201204056810628, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7840868697502066622, guid: 842b403de7eda38438c186d7bcc62bd4, type: 3}
       propertyPath: attackDistance
       value: 1
@@ -84410,8 +84452,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1792217784}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 8.8, y: 2.22, z: -47.1}
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
+  m_LocalPosition: {x: 8.836326, y: -4.1099997, z: -37.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -84432,7 +84474,7 @@ Transform:
   - {fileID: 137575599}
   - {fileID: 2047321989}
   - {fileID: 1950936145}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!1 &1792949058 stripped
 GameObject:
@@ -89277,19 +89319,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 2109734244}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.4367976
+      value: -7.400472
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.560378
+      value: -1.7696218
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 91.05
+      value: 101.100006
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -89297,7 +89339,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -89305,7 +89347,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -89331,6 +89373,11 @@ PrefabInstance:
 --- !u!1 &1852560751 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
+  m_PrefabInstance: {fileID: 1852560750}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1852560754 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 302d9adcc13564e58aa678df4a08150b, type: 3}
   m_PrefabInstance: {fileID: 1852560750}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1852889492
@@ -92072,6 +92119,80 @@ Transform:
   m_Children: []
   m_Father: {fileID: 460410227}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1886510525
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.542
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.70441777
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -17.631
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+      propertyPath: m_Name
+      value: pistola_v1_low
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+--- !u!1 &1886510526 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b8cbe3321702b431eb2105d5fd3738aa, type: 3}
+  m_PrefabInstance: {fileID: 1886510525}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1887740269
 GameObject:
   m_ObjectHideFlags: 0
@@ -100074,7 +100195,7 @@ Transform:
   m_GameObject: {fileID: 1929556843}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -41.39, y: 2.22, z: 12.78}
+  m_LocalPosition: {x: -41.353676, y: -4.1099997, z: 22.829998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -100094,7 +100215,7 @@ Transform:
   - {fileID: 650373499}
   - {fileID: 868584657}
   - {fileID: 1833140649}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 2109734244}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1929991745
 PrefabInstance:
@@ -100153,6 +100274,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: eb25c825f408c4e36aea48cc2d0594b7, type: 3}
+--- !u!1 &1932482372 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 408798922774423175, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+  m_PrefabInstance: {fileID: 3534587187094455702}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1936283072
 GameObject:
   m_ObjectHideFlags: 0
@@ -106094,6 +106220,19 @@ Transform:
   - {fileID: 1986791238}
   - {fileID: 1855674565}
   - {fileID: 65284394}
+  - {fileID: 441550831}
+  - {fileID: 1929556844}
+  - {fileID: 1003138547}
+  - {fileID: 1792217785}
+  - {fileID: 1181108886}
+  - {fileID: 683074661}
+  - {fileID: 746296782}
+  - {fileID: 478933908}
+  - {fileID: 1655928349}
+  - {fileID: 686120539}
+  - {fileID: 1852560754}
+  - {fileID: 910766097}
+  - {fileID: 1220641796}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2119759887
@@ -107529,6 +107668,123 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.04936862, y: 0.27968353, z: 0.31163883}
   m_Center: {x: 0.005368948, y: -0.008259624, z: 0.07159567}
+--- !u!1001 &3534587187094455702
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 284729477955878432, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 408798922774423175, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Name
+      value: PistolaV3
+      objectReference: {fileID: 0}
+    - target: {fileID: 408798922774423175, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 408798922774423175, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_TagString
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.2906403
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.70441747
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -17.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1887172280293338331, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4150220500065684374, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5525286597414708999, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7200630021436561418, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8648581675151063653, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 270
+      objectReference: {fileID: 0}
+    - target: {fileID: 8790717958850841941, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
 --- !u!1 &3593416633767027241
 GameObject:
   m_ObjectHideFlags: 0
@@ -108205,17 +108461,6 @@ SceneRoots:
   - {fileID: 919912937}
   - {fileID: 921318982}
   - {fileID: 244301157}
-  - {fileID: 441550831}
-  - {fileID: 1929556844}
-  - {fileID: 1003138547}
-  - {fileID: 1792217785}
-  - {fileID: 1181108886}
-  - {fileID: 683074661}
-  - {fileID: 746296778}
-  - {fileID: 478933904}
-  - {fileID: 1655928345}
-  - {fileID: 686120535}
-  - {fileID: 1852560750}
   - {fileID: 794863129}
-  - {fileID: 910766093}
-  - {fileID: 1220641792}
+  - {fileID: 1886510525}
+  - {fileID: 3534587187094455702}
