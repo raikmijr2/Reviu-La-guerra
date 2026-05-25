@@ -1,0 +1,66 @@
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+
+public class GameManagerScript : MonoBehaviour
+{
+    public static GameManagerScript instance;
+    public Image panel;
+    public Image overlay;
+
+    public float maxHealth = 100f;
+    private float currentHealth;
+    public float regenRate = 5f;
+    public float regenDelay = 10f;
+    private float timeSinceLastDamage;
+    public float panelMaxAlpha = 0.25f;
+    public float overlayMaxAlpha = 1f;
+
+    void Start()
+    {
+        instance = this;
+        currentHealth = maxHealth;
+        timeSinceLastDamage = regenDelay;
+        UpdateAlpha();
+    }
+
+    public void ReceiveDamage(float damage)
+    {
+        currentHealth -= damage;
+        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+        UpdateAlpha();
+
+        if (currentHealth <= 0)
+        {
+            SceneManager.LoadScene("Final");
+            return;
+        }
+
+        timeSinceLastDamage = 0f;
+    }
+
+    private void UpdateAlpha()
+    {
+        float t = 1f - (currentHealth / maxHealth);
+        SetAlpha(panel, t * panelMaxAlpha);
+        SetAlpha(overlay, t * overlayMaxAlpha);
+    }
+
+    private void SetAlpha(Image img, float alpha)
+    {
+        if (img == null) return;
+        Color c = img.color;
+        c.a = alpha;
+        img.color = c;
+    }
+
+    void Update()
+    {
+        timeSinceLastDamage += Time.deltaTime;
+        if (timeSinceLastDamage >= regenDelay && currentHealth < maxHealth)
+        {
+            currentHealth = Mathf.Min(currentHealth + regenRate * Time.deltaTime, maxHealth);
+            UpdateAlpha();
+        }
+    }
+}

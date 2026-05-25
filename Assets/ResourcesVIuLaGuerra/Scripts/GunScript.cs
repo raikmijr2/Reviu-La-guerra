@@ -17,6 +17,7 @@ public class GunScript : MonoBehaviour
 
     private bool isReloading = false;
     private bool isShooting = false;
+    private bool hasFired = false;
     public bool isGrabbed = false;
     public bool isInserted = false;
 
@@ -129,13 +130,15 @@ public class GunScript : MonoBehaviour
         }
 
 
-        if (rightHand.TryGetFeatureValue(CommonUsages.triggerButton, out bool triggerButtonValue) && triggerButtonValue)
+        if (rightHand.TryGetFeatureValue(CommonUsages.triggerButton, out bool triggerButtonValue))
         {
-            
-            if (!isShooting && !isReloading && currentMagazine != null && currentMagazine.bullets > 0 && isGrabbed)
+            if (triggerButtonValue && !hasFired && !isShooting && !isReloading && currentMagazine != null && currentMagazine.bullets > 0 && isGrabbed)
             {
+                hasFired = true;
                 StartCoroutine(disparar());
             }
+            if (!triggerButtonValue)
+                hasFired = false;
         }
     }
     private IEnumerator disparar()

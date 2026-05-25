@@ -110,6 +110,14 @@ UnityPlayModeSaver.csproj
 UnityPlayModeSaverEditor.csproj
 UserSettings/Layouts/default-6000.dwlt
 Assembly-CSharp.csproj
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+Assembly-CSharp.csproj
+*.csproj
+UserSettings/Layouts/default-6000.dwlt
+=======
+>>>>>>> Stashed changes
 Assembly-CSharp-Editor.csproj
 Assembly-CSharp-Editor.csproj
 Assembly-CSharp.csproj
@@ -121,4 +129,8 @@ UserSettings/Layouts/default-6000.dwlt
 UserSettings/Layouts/default-6000.dwlt
 Assembly-CSharp.csproj
 *.csproj
+<<<<<<< Updated upstream
+=======
+>>>>>>> b61ac3b5992837012c14610f13594a452763dba2
+>>>>>>> Stashed changes
 *.dwlt

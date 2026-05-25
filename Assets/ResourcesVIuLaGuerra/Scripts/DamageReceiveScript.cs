@@ -18,10 +18,6 @@ public class DamageReceiveScript : MonoBehaviour
     }
     public void ReceiveDamage(float damage)
     {
-        currentLife -= damage;
-        if (currentLife <= 0)
-        {
-            SceneManager.LoadScene("Lost");
-        }
+        GameManagerScript.instance.ReceiveDamage(damage);
     }
 }
