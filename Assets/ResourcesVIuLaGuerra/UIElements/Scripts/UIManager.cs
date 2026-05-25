@@ -47,12 +47,12 @@ public class UIManager : MonoBehaviour
 
     public void StartCampaign()
     {
-        SceneManager.LoadScene("GameScene");
+        SceneManager.LoadScene("Game");
     }
 
     public void ContinueGame()
     {
-        SceneManager.LoadScene("GameScene");
+        SceneManager.LoadScene("Game");
     }
 
     public void QuitGame()

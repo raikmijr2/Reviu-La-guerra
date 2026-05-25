@@ -55,6 +55,7 @@
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\MeleAttackScript.cs" />
     <Compile Include="Assets\Scripts\Target.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\UIElements\Scripts\AutoScrollText.cs" />
+    <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\WinScript.cs" />
     <Compile Include="Assets\Scripts\ScoreManagerTMP.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\BeltMeleScript.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\DamageReceiveScript.cs" />

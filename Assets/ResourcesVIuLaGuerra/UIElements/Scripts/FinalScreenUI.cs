@@ -16,4 +16,19 @@ public class FinalScreenUI : MonoBehaviour
             titleText.text = "DERROTA";
         }
     }
+
+    public void TornarMenu()
+    {
+        GameResult.playerWon = false;
+        UnityEngine.SceneManagement.SceneManager.LoadScene("UIProva");
+    }   
+    public void tornarPartida()
+    {
+        GameResult.playerWon = false;
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Game");
+    }
+    public void sortirJoc()
+    {
+        Application.Quit();
+    }
 }

@@ -9,6 +9,7 @@ TagManager:
   - Melee
   - Gun
   - Ground
+  - Win
   layers:
   - Default
   - TransparentFX

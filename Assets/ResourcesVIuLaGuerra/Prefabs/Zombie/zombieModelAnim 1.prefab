@@ -100,7 +100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
-  speed: 0.75
+  speed: 0.25
   speedChasing: 1.25
   maxLife: 5
   movementTypeSelected: 1
