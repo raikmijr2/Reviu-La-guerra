@@ -118,3 +118,7 @@ UnityPlayModeSaverEditor.csproj
 UserSettings/Layouts/default-6000.dwlt
 *.csproj
 *.dwlt
+UserSettings/Layouts/default-6000.dwlt
+Assembly-CSharp.csproj
+*.csproj
+*.dwlt
