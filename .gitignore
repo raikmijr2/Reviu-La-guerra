@@ -105,3 +105,8 @@ InitTestScene*.unity*
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 .DS_Store
+Assembly-CSharp-Editor.csproj
+UnityPlayModeSaver.csproj
+UnityPlayModeSaverEditor.csproj
+UserSettings/Layouts/default-6000.dwlt
+Assembly-CSharp.csproj

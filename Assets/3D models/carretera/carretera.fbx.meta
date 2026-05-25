@@ -3,12 +3,7 @@ guid: 49ebba3ee388c4cd1bc285063a70a611
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Carretera_Acera_mtl
-    second: {fileID: 2100000, guid: 37ca7a19d66c8465faf53698dc517919, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0
