@@ -110,3 +110,11 @@ UnityPlayModeSaver.csproj
 UnityPlayModeSaverEditor.csproj
 UserSettings/Layouts/default-6000.dwlt
 Assembly-CSharp.csproj
+Assembly-CSharp-Editor.csproj
+Assembly-CSharp-Editor.csproj
+Assembly-CSharp.csproj
+UnityPlayModeSaver.csproj
+UnityPlayModeSaverEditor.csproj
+UserSettings/Layouts/default-6000.dwlt
+*.csproj
+*.dwlt
