@@ -22,6 +22,7 @@ public class ZombieScript : MonoBehaviour
     private bool hasEnteredAttackAnim = false;
     private bool isHit = false;
     private bool hasEnteredHitAnim = false;
+    public float activationRange = 15f;
     public float chaseRange = 6f;
     public float attackDistance = 2.5f;
     private float currentVelocity;
@@ -57,6 +58,7 @@ public class ZombieScript : MonoBehaviour
         {
             StartRandomRoutine();
         }
+        CheckActivation();
         Chase();
     }
     private void HandleHit()
@@ -147,6 +149,18 @@ public class ZombieScript : MonoBehaviour
         }
         
     }
+    private void CheckActivation()
+    {
+        if (movementTypeSelected == movementType.statico && !isDead)
+        {
+            float distance = Vector3.Distance(transform.position, player.position);
+            if (distance <= activationRange)
+            {
+                movementTypeSelected = movementType.randomMovement;
+                StartRandomRoutine();
+            }
+        }
+    }
     private void Chase()
     {
         if (!isDead && !isAttacking)
@@ -187,8 +201,8 @@ public class ZombieScript : MonoBehaviour
     {
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, chaseRange);
-
-       
+        Gizmos.color = Color.blue;
+        Gizmos.DrawWireSphere(transform.position, activationRange);
     }
     public void TakeDamage(int damage)
     {
@@ -217,7 +231,8 @@ public class ZombieScript : MonoBehaviour
         animator.SetBool("isChasing", isChasing);
         animator.SetBool("isDead", true);
         agent.isStopped = true;
-        agent.velocity = Vector3.zero; 
+        agent.velocity = Vector3.zero;
+        GameManagerScript.instance.OnZombieDied();
         yield return new WaitForSeconds(4f);
         Destroy(gameObject);
     }

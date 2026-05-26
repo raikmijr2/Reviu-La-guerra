@@ -18,6 +18,8 @@ public class GunScript : MonoBehaviour
     private bool isReloading = false;
     private bool isShooting = false;
     private bool hasFired = false;
+    private bool hasBeenGrabbedOnce = false;
+    public AudioClip firstGrabAudio;
     public bool isGrabbed = false;
     public bool isInserted = false;
 
@@ -113,6 +115,12 @@ public class GunScript : MonoBehaviour
     {
         isGrabbed = (args.NewState == InteractableState.Select);
 
+        if (isGrabbed && !hasBeenGrabbedOnce)
+        {
+            hasBeenGrabbedOnce = true;
+            if (audioSource != null && firstGrabAudio != null)
+                audioSource.PlayOneShot(firstGrabAudio);
+        }
     }
 
     void Update()

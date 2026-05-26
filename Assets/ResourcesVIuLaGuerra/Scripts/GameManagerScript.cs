@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -16,9 +17,16 @@ public class GameManagerScript : MonoBehaviour
     public float panelMaxAlpha = 0.25f;
     public float overlayMaxAlpha = 1f;
 
+    public List<ZombieScript> zombies;
+    public AudioClip fewZombiesAudio;
+    public int fewZombiesThreshold = 4;
+    private bool fewZombiesAudioPlayed = false;
+    private AudioSource audioSource;
+
     void Start()
     {
         instance = this;
+        audioSource = GetComponent<AudioSource>();
         currentHealth = maxHealth;
         timeSinceLastDamage = regenDelay;
         UpdateAlpha();
@@ -52,6 +60,18 @@ public class GameManagerScript : MonoBehaviour
         Color c = img.color;
         c.a = alpha;
         img.color = c;
+    }
+
+    public void OnZombieDied()
+    {
+        if (fewZombiesAudioPlayed) return;
+        int alive = zombies.FindAll(z => z != null).Count;
+        if (alive <= fewZombiesThreshold)
+        {
+            fewZombiesAudioPlayed = true;
+            if (audioSource != null && fewZombiesAudio != null)
+                audioSource.PlayOneShot(fewZombiesAudio);
+        }
     }
 
     void Update()
