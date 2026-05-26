@@ -1409,7 +1409,7 @@ MonoBehaviour:
   - {fileID: 1746180311}
   - {fileID: 1711110539}
   - {fileID: 260413984}
-  fewZombiesAudio: {fileID: 0}
+  fewZombiesAudio: {fileID: 8300000, guid: cde7a22abeae3324d92166f244470dd1, type: 3}
   fewZombiesThreshold: 4
 --- !u!4 &48269710
 Transform:
@@ -4837,7 +4837,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: e22cadd3ff7ae6147ad2dcfc11972bc1, type: 3}
 --- !u!65 &157100626
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7128,7 +7128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: 9c4cac3407986594aaa733442f0280f3, type: 3}
 --- !u!65 &209740695
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7546,7 +7546,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: a488b9407199fea42b418cace86702ee, type: 3}
 --- !u!65 &217378341
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -20569,7 +20569,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: 07e366594ef271249aab7da66261276b, type: 3}
 --- !u!1 &573648026 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 886a55105ff7a41e4bfe774fe3f58229, type: 3}
@@ -62976,7 +62976,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: a38d1f346a1de4748bce840e1d5bbd42, type: 3}
 --- !u!65 &1779375799
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -64677,7 +64677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: 2c1a8748c8b74aa43a99d4ebf3663a95, type: 3}
 --- !u!65 &1827612444
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -79502,7 +79502,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: 6b36a1dd086db3b4fb68ac22a55c2368, type: 3}
 --- !u!1 &2091042683
 GameObject:
   m_ObjectHideFlags: 0
@@ -80822,7 +80822,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97cb7cb53252cd541b92b43c16e96468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioOnTouch
-  clip: {fileID: 0}
+  clip: {fileID: 8300000, guid: 5c6b93eb64022dc42977177e3236b3c6, type: 3}
 --- !u!65 &2114406084
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -82562,6 +82562,10 @@ PrefabInstance:
       propertyPath: fireRate
       value: 0.5
       objectReference: {fileID: 0}
+    - target: {fileID: 6325709889264899697, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
+      propertyPath: firstGrabAudio
+      value: 
+      objectReference: {fileID: 8300000, guid: cfd8e4ed07a315b4cac7e5589950e7fb, type: 3}
     - target: {fileID: 7080280053430266014, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.0361
@@ -83321,6 +83325,6 @@ SceneRoots:
   - {fileID: 921318982}
   - {fileID: 244301157}
   - {fileID: 794863129}
-  - {fileID: 3534587187094455702}
   - {fileID: 48269710}
+  - {fileID: 3534587187094455702}
   - {fileID: 1118300441}
