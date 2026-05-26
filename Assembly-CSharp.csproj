@@ -53,6 +53,7 @@
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\WFX_Demo_RandomDir.cs" />
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\CFX_Demo_RotateCamera.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\MeleAttackScript.cs" />
+    <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\DesvaneciCamaraFinal.cs" />
     <Compile Include="Assets\Scripts\Target.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\UIElements\Scripts\AutoScrollText.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\WinScript.cs" />

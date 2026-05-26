@@ -4,6 +4,7 @@ public class AudioOnTouch : MonoBehaviour
 {
     public AudioClip clip;
     private AudioSource audioSource;
+    private bool hasPlayed = false;
 
     void Start()
     {
@@ -14,7 +15,14 @@ public class AudioOnTouch : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        if (other.CompareTag("Player") && !hasPlayed)
         if (clip != null)
+        {
+            hasPlayed = true;
             audioSource.PlayOneShot(clip);
+            Destroy(gameObject, clip.length);
+        }
+    
     }
+
 }

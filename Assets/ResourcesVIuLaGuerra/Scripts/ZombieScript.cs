@@ -13,6 +13,8 @@ public class ZombieScript : MonoBehaviour
     public float maxLife = 3;
     private bool isAttacking = false;
     private bool isDead = false;
+    private bool isDying = false;
+    private bool isInvincible = false;
     private int selectedMovement;
     public movementType movementTypeSelected;
     private NavMeshAgent agent;
@@ -24,6 +26,7 @@ public class ZombieScript : MonoBehaviour
     private bool hasEnteredHitAnim = false;
     public float activationRange = 15f;
     public float chaseRange = 6f;
+    public ZombieScript[] grupoZombies;
     public float attackDistance = 2.5f;
     private float currentVelocity;
     public enum movementType { 
@@ -156,6 +159,7 @@ public class ZombieScript : MonoBehaviour
             float distance = Vector3.Distance(transform.position, player.position);
             if (distance <= activationRange)
             {
+                activationRange = 100f;
                 movementTypeSelected = movementType.randomMovement;
                 StartRandomRoutine();
             }
@@ -165,11 +169,21 @@ public class ZombieScript : MonoBehaviour
     {
         if (!isDead && !isAttacking)
         {
+            if (currentLife < maxLife)
+            {
+                chaseRange = 100f;
+            }
             float distance = Vector3.Distance(transform.position, player.position);
             if (distance <= chaseRange)
             {
+                chaseRange = 100f;
                 agent.speed = speedChasing;
-                isChasing = true;
+                if (!isChasing)
+                {
+                    isChasing = true;
+                    foreach (ZombieScript z in grupoZombies)
+                        if (z != null && !z.isDead) z.ForceChase();
+                }
                 StopCurrentRoutine();
                 animator.SetBool("isChasing", isChasing);
                 agent.SetDestination(player.position);
@@ -181,6 +195,17 @@ public class ZombieScript : MonoBehaviour
                 animator.SetBool("isChasing", isChasing);
             }
         }
+    }
+    public void ForceChase()
+    {
+        if (isDead || isChasing) return;
+        isChasing = true;
+        chaseRange = 100f;
+        movementTypeSelected = movementType.randomMovement;
+        StopCurrentRoutine();
+        animator.SetBool("isChasing", isChasing);
+        agent.speed = speedChasing;
+        agent.SetDestination(player.position);
     }
     public void TryApplyDamageToPlayer()
     {
@@ -206,19 +231,27 @@ public class ZombieScript : MonoBehaviour
     }
     public void TakeDamage(int damage)
     {
-        if (isDead) return;
+        if (isDead || isDying || isInvincible) return;
         currentLife -= damage;
         if (currentLife <= 0)
         {
+            isDying = true;
             StartCoroutine(Die());
         }
         else
         {
+            isInvincible = true;
+            StartCoroutine(InvincibilityFrames());
             isHit = true;
         hasEnteredHitAnim = false;
         animator.SetBool("isHit", true);
         }
         
+    }
+    private IEnumerator InvincibilityFrames()
+    {
+        yield return new WaitForSeconds(0.45f);
+        isInvincible = false;
     }
     private IEnumerator Die()
     {

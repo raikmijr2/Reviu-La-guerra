@@ -101,11 +101,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieScript
   currentLife: 0
   speed: 0.25
-  speedChasing: 1.25
+  speedChasing: 1.15
   maxLife: 5
   movementTypeSelected: 1
+  activationRange: 15
   chaseRange: 6
-  attackDistance: 2.5
+  attackDistance: 1.5
 --- !u!195 &9057834689190312421
 NavMeshAgent:
   m_ObjectHideFlags: 0
