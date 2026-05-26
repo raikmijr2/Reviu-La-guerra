@@ -27,6 +27,14 @@ public class MeleAttackScript : MonoBehaviour
 
             isGrabbed = grabInteractable.State == InteractableState.Select;
         }
+
+        Collider ownCollider = GetComponent<Collider>();
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+        if (ownCollider != null && playerObj != null)
+        {
+            foreach (Collider c in playerObj.GetComponentsInChildren<Collider>(true))
+                Physics.IgnoreCollision(ownCollider, c);
+        }
     }
 
     private void OnGrabStateChanged(InteractableStateChangeArgs args)

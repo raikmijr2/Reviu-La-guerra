@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 16005
+  controlID: 9539
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 16006
+  controlID: 9540
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 16061
+  controlID: 9572
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -817,9 +817,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -120.793205, y: -26.699572, z: -71.52575}
+    m_Target: {x: 0.117207825, y: 0.20576598, z: -20.85168}
     speed: 2
-    m_Value: {x: -120.793205, y: -26.699572, z: -71.52575}
+    m_Value: {x: 0.117207825, y: 0.20576598, z: -20.85168}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -865,13 +865,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.08409046, y: 0.9094004, z: -0.34099153, w: -0.22342506}
+    m_Target: {x: -0.3449524, y: 0.19450478, z: -0.073099546, w: -0.91548795}
     speed: 2
-    m_Value: {x: -0.08407893, y: 0.90927577, z: -0.3409448, w: -0.22339444}
+    m_Value: {x: -0.3449031, y: 0.19447699, z: -0.0730891, w: -0.9153571}
   m_Size:
-    m_Target: 48.01737
+    m_Target: 2.562982
     speed: 2
-    m_Value: 48.01737
+    m_Value: 2.562982
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -998,8 +998,8 @@ MonoBehaviour:
     y: 0
     width: 432
     height: 534
-  m_MinSize: {x: 202, y: 226}
-  m_MaxSize: {x: 4002, y: 4026}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 9}
   m_Panes:
   - {fileID: 9}
@@ -1045,26 +1045,20 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 3897}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -98344
-      - m_Data: -88752
-      - m_Data: -75118
-      - m_Data: -18832
+      - m_Data: -108256
+      - m_Data: -90816
+      - m_Data: -12682
       - m_Data: -1340
-      - m_Data: 67312
-      - m_Data: 68586
-      - m_Data: 71804
-      - m_Data: 152668
-      - m_Data: 153426
-      - m_Data: 155910
-      - m_Data: 156760
-      - m_Data: 158526
-      - m_Data: 158802
-      - m_Data: 159128
+      - m_Data: 65352
+      - m_Data: 66680
+      - m_Data: 69468
+      - m_Data: 71238
+      - m_Data: 71514
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1114,7 +1108,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 16007
+  controlID: 9541
   draggingID: 0
 --- !u!114 &11
 MonoBehaviour:
@@ -1212,7 +1206,7 @@ MonoBehaviour:
   - {fileID: 16}
   - {fileID: 17}
   m_Selected: 0
-  m_LastSelected: 1
+  m_LastSelected: 3
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1262,7 +1256,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/ResourcesVIuLaGuerra/Scripts
+    - Assets/ResourcesVIuLaGuerra/UIElements/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1272,26 +1266,27 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 56
   m_LastFolders:
-  - Assets/ResourcesVIuLaGuerra/Scripts
+  - Assets/ResourcesVIuLaGuerra/UIElements/Scenes
   m_LastFoldersGridSize: 56
   m_LastProjectPath: C:\Users\Eric\Documents\GitHub\Reviu-La-guerra
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 335}
+    scrollPos: {x: 0, y: 355}
     m_SelectedIDs:
-    - m_Data: 87762
+    - m_Data: 164552
     m_LastClickedID:
-      m_Data: 87762
+      m_Data: 164552
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 87206
-    - m_Data: 87208
-    - m_Data: 87210
-    - m_Data: 87212
-    - m_Data: 87214
-    - m_Data: 87216
+    - m_Data: 87254
+    - m_Data: 87256
+    - m_Data: 87258
+    - m_Data: 87260
+    - m_Data: 87262
+    - m_Data: 87264
+    - m_Data: 87822
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -1326,12 +1321,12 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 87206
-    - m_Data: 87208
-    - m_Data: 87210
-    - m_Data: 87212
-    - m_Data: 87214
-    - m_Data: 87216
+    - m_Data: 87254
+    - m_Data: 87256
+    - m_Data: 87258
+    - m_Data: 87260
+    - m_Data: 87262
+    - m_Data: 87264
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -1361,9 +1356,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 87116
-    m_LastClickedInstanceID: 87116
-    m_HadKeyboardFocusLastEvent: 0
+    - m_Data: 164674
+    m_LastClickedInstanceID: 164674
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 92094
     - m_Data: 101022
@@ -1378,6 +1373,8 @@ MonoBehaviour:
     - m_Data: 148892
     - m_Data: 222880
     - m_Data: 223036
+    - m_Data: 72156
+    - m_Data: 72346
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1645,7 +1642,7 @@ MonoBehaviour:
       oldMaxSizes: 
       oldSplitSize: 0
     m_HorizontalSplitter:
-      ID: 375
+      ID: 8721
       splitterInitialOffset: 0
       currentActiveSplitter: -1
       realSizes:
@@ -1744,7 +1741,7 @@ MonoBehaviour:
     m_CachedPref: 267
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: 87116
+  m_LastInspectedObjectInstanceID: 164674
   m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 0

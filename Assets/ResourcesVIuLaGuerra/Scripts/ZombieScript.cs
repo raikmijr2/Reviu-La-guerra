@@ -1,3 +1,4 @@
+﻿using UnityEngine.Audio;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
@@ -24,11 +25,22 @@ public class ZombieScript : MonoBehaviour
     private bool hasEnteredAttackAnim = false;
     private bool isHit = false;
     private bool hasEnteredHitAnim = false;
+    private bool isPlayingChaseClip = false;
     public float activationRange = 15f;
     public float chaseRange = 6f;
     public ZombieScript[] grupoZombies;
     public float attackDistance = 2.5f;
     private float currentVelocity;
+
+    [Header ("Audio")]
+    private AudioSource audioSource;
+    private AudioSource movementAudioSource;
+    public AudioMixerGroup Pases;
+    public AudioClip[] hitClips;
+    public AudioClip attackClip;
+    public AudioClip walkClip;
+    public AudioClip runClip;
+    public AudioClip[] chasingClips;
     public enum movementType { 
         statico, 
         randomMovement,
@@ -40,6 +52,11 @@ public class ZombieScript : MonoBehaviour
         selectedMovement = (int)movementTypeSelected;
         agent = GetComponent<NavMeshAgent>();
         animator = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
+        movementAudioSource = gameObject.AddComponent<AudioSource>();
+        movementAudioSource.outputAudioMixerGroup = Pases;
+        movementAudioSource.loop = true;
+        movementAudioSource.spatialBlend = 1f;
         agent.stoppingDistance = attackDistance;
         if (movementTypeSelected == movementType.randomMovement)
         {
@@ -63,6 +80,41 @@ public class ZombieScript : MonoBehaviour
         }
         CheckActivation();
         Chase();
+        UpdateMovementAudio();
+    }
+    private void UpdateMovementAudio()
+    {
+        if (isAttacking || isHit || currentVelocity < 0.1f)
+        {
+            movementAudioSource.Stop();
+            return;
+        }
+
+        AudioClip target = isChasing ? runClip : walkClip;
+        if (target == null) return;
+
+        if (movementAudioSource.clip != target)
+        {
+            movementAudioSource.clip = target;
+            movementAudioSource.Play();
+        }
+        else if (!movementAudioSource.isPlaying)
+        {
+            movementAudioSource.Play();
+        }
+
+        if (isChasing && chasingClips.Length > 0 && !isPlayingChaseClip)
+            StartCoroutine(PlayChaseClip());
+    }
+
+    private IEnumerator PlayChaseClip()
+    {
+        isPlayingChaseClip = true;
+        AudioClip clip = chasingClips[Random.Range(0, chasingClips.Length)];
+        audioSource.pitch = Random.Range(0.9f, 1.1f);
+        audioSource.PlayOneShot(clip);
+        yield return new WaitForSeconds(clip.length);
+        isPlayingChaseClip = false;
     }
     private void HandleHit()
     {
@@ -91,6 +143,8 @@ public class ZombieScript : MonoBehaviour
             hasEnteredAttackAnim = false;
             agent.isStopped = true;
             animator.SetBool("isAttacking", true);
+            audioSource.pitch = Random.Range(0.9f, 1.1f);
+            audioSource.PlayOneShot(attackClip);
         }
 
         if (isAttacking)
@@ -232,6 +286,7 @@ public class ZombieScript : MonoBehaviour
     public void TakeDamage(int damage)
     {
         if (isDead || isDying || isInvincible) return;
+        playHitSound();
         currentLife -= damage;
         if (currentLife <= 0)
         {
@@ -269,4 +324,13 @@ public class ZombieScript : MonoBehaviour
         yield return new WaitForSeconds(4f);
         Destroy(gameObject);
     }
+    private void playHitSound()
+    {
+        if (hitClips.Length == 0) return;
+        AudioClip clip = hitClips[Random.Range(0, hitClips.Length)];
+        audioSource.pitch = Random.Range(0.9f, 1.1f);
+        audioSource.PlayOneShot(clip);
+    }
 }
+
+

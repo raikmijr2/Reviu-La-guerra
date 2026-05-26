@@ -23,10 +23,17 @@ public class GameManagerScript : MonoBehaviour
     private bool fewZombiesAudioPlayed = false;
     private AudioSource audioSource;
 
+    public AudioClip lowHealthAudio;
+    private AudioSource lowHealthAudioSource;
+    
+
     void Start()
     {
         instance = this;
         audioSource = GetComponent<AudioSource>();
+        lowHealthAudioSource = gameObject.AddComponent<AudioSource>();
+        lowHealthAudioSource.clip = lowHealthAudio;
+        lowHealthAudioSource.loop = true;
         currentHealth = maxHealth;
         timeSinceLastDamage = regenDelay;
         UpdateAlpha();
@@ -52,6 +59,16 @@ public class GameManagerScript : MonoBehaviour
         float t = 1f - (currentHealth / maxHealth);
         SetAlpha(panel, t * panelMaxAlpha);
         SetAlpha(overlay, t * overlayMaxAlpha);
+        UpdateLowHealthAudio();
+    }
+
+    private void UpdateLowHealthAudio()
+    {
+        if (lowHealthAudio == null) return;
+        if (currentHealth <= 25f && !lowHealthAudioSource.isPlaying)
+            lowHealthAudioSource.Play();
+        else if (currentHealth > 25f && lowHealthAudioSource.isPlaying)
+            lowHealthAudioSource.Stop();
     }
 
     private void SetAlpha(Image img, float alpha)

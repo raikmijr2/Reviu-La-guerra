@@ -1411,6 +1411,7 @@ MonoBehaviour:
   - {fileID: 260413984}
   fewZombiesAudio: {fileID: 8300000, guid: cde7a22abeae3324d92166f244470dd1, type: 3}
   fewZombiesThreshold: 4
+  lowHealthAudio: {fileID: 8300000, guid: 9ceb89958a5a0624f8301bf87e840f80, type: 3}
 --- !u!4 &48269710
 Transform:
   m_ObjectHideFlags: 0
@@ -18442,6 +18443,12 @@ MonoBehaviour:
   chaseRange: 6
   grupoZombies: []
   attackDistance: 0.5
+  Pases: {fileID: 0}
+  hitClips: []
+  attackClip: {fileID: 0}
+  walkClip: {fileID: 0}
+  runClip: {fileID: 0}
+  chasingClips: []
 --- !u!54 &506807700
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -19299,9 +19306,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 5183771150328933355, guid: 429016a525e22d6478b3ec625dc21bcb, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 6d15b8ad33eeeb64bb7927671f85eade, type: 3}
+  m_Resource: {fileID: 8300000, guid: 64e394d7070322f489e3e4b70d30aaaa, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.797
+  m_Volume: 0.672
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -80147,7 +80154,7 @@ MonoBehaviour:
   clip: {fileID: 0}
   fadeDuration: 2
   sceneDelay: 10
-  sceneToLoad: Final
+  sceneToLoad: FInal
 --- !u!1 &2091042683
 GameObject:
   m_ObjectHideFlags: 0

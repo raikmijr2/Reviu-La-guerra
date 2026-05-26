@@ -55,6 +55,7 @@ public class GunScript : MonoBehaviour
     [Header("Audio Mixer Groups")]
     public AudioMixerGroup SFX;
     public AudioMixerGroup veus;
+    private bool isPlayingChaseClip = false;
 
     void Awake()
     {
@@ -73,6 +74,14 @@ public class GunScript : MonoBehaviour
             return;
         }
         audioSource.outputAudioMixerGroup = SFX;
+
+        /*Collider ownCollider = GetComponent<Collider>();
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+        if (ownCollider != null && playerObj != null)
+        {
+            foreach (Collider c in playerObj.GetComponentsInChildren<Collider>(true))
+                Physics.IgnoreCollision(ownCollider, c);
+        }*/
     }
 
     public void TryInsertMagazine()
