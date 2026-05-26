@@ -1,7 +1,9 @@
-﻿using Oculus.Interaction;
+﻿using UnityEngine.Audio;
+using Oculus.Interaction;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.XR;
+
 
 public class GunScript : MonoBehaviour
 {
@@ -30,9 +32,12 @@ public class GunScript : MonoBehaviour
 
     [Header("Prefabs")]
     public GameObject muzzlePrefab;
-    public AudioClip gunAudio;
-    public AudioClip rechargeAudio;
     public GameObject bulletPrefab;
+    [Header("Audio Clips")]
+    public AudioClip gunAudio;
+    public AudioClip insertMagazineAudio;
+    public AudioClip ejectMagazineAudio;
+
 
 
     private AudioSource audioSource;
@@ -46,6 +51,10 @@ public class GunScript : MonoBehaviour
 
     [HideInInspector]
     public bool isGrounded = false;
+
+    [Header("Audio Mixer Groups")]
+    public AudioMixerGroup SFX;
+    public AudioMixerGroup veus;
 
     void Awake()
     {
@@ -63,6 +72,7 @@ public class GunScript : MonoBehaviour
             enabled = false;
             return;
         }
+        audioSource.outputAudioMixerGroup = SFX;
     }
 
     public void TryInsertMagazine()
@@ -70,7 +80,11 @@ public class GunScript : MonoBehaviour
 
         if (currentMagazine != null)
         {
-
+            if (audioSource != null && insertMagazineAudio != null)
+            {
+                audioSource.pitch = Random.Range(0.9f, 1.1f);
+                audioSource.PlayOneShot(insertMagazineAudio);
+            }
             currentMagazine.DisableGrab();
             currentMagazine.isInserted = true;
             currentMagazine.transform.SetParent(attachPoint);
@@ -85,7 +99,8 @@ public class GunScript : MonoBehaviour
     {
         if (currentMagazine != null)
         {
-
+            audioSource.pitch = Random.Range(0.9f, 1.1f);
+            audioSource.PlayOneShot(ejectMagazineAudio);
             currentMagazine.gameObject.transform.SetParent(null);
             currentMagazine.EnableGrab();
             currentMagazine.isInserted = false;
@@ -119,7 +134,11 @@ public class GunScript : MonoBehaviour
         {
             hasBeenGrabbedOnce = true;
             if (audioSource != null && firstGrabAudio != null)
+            {
+                audioSource.outputAudioMixerGroup = veus;
                 audioSource.PlayOneShot(firstGrabAudio);
+                audioSource.outputAudioMixerGroup = SFX;
+            }
         }
     }
 
@@ -178,8 +197,10 @@ public class GunScript : MonoBehaviour
             Instantiate(muzzlePrefab, shootPoint.position, shootPoint.rotation);
 
         if (audioSource != null && gunAudio != null)
+        {
+            audioSource.pitch = Random.Range(0.9f, 1.1f);
             audioSource.PlayOneShot(gunAudio);
-
+        }
 
 
         yield return new WaitForSeconds(fireRate);
