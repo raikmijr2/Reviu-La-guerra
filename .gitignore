@@ -134,3 +134,4 @@ Assembly-CSharp.csproj
 >>>>>>> b61ac3b5992837012c14610f13594a452763dba2
 >>>>>>> Stashed changes
 *.dwlt
+/UserSettings
