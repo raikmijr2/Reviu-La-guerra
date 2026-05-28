@@ -9,7 +9,10 @@ public class DesvaneciCamaraFinal : MonoBehaviour
     public AudioClip clip;
     public float fadeDuration = 2f;
     public float sceneDelay = 10f;
-    public string sceneToLoad;
+
+    [Header("Locomotion a bloquear")]
+    public GameObject[] locomotionObjects;
+    
 
     private AudioSource audioSource;
     private bool triggered = false;
@@ -25,6 +28,13 @@ public class DesvaneciCamaraFinal : MonoBehaviour
     {
         if (triggered) return;
         triggered = true;
+
+        foreach (ZombieScript zombie in GameManagerScript.instance.zombies)
+            zombie?.gameObject.SetActive(false);
+
+        foreach (GameObject obj in locomotionObjects)
+            obj?.SetActive(false);
+
         StartCoroutine(FadeAndLoad());
     }
 
@@ -47,6 +57,6 @@ public class DesvaneciCamaraFinal : MonoBehaviour
             audioSource.PlayOneShot(clip);
 
         yield return new WaitForSeconds(sceneDelay);
-        SceneManager.LoadScene(sceneToLoad);
+        SceneManager.LoadScene("FInal");
     }
 }

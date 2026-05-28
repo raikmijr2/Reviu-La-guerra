@@ -65,12 +65,13 @@ public class MeleAttackScript : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
+        if (!isGrabbed) return;
         if (other.CompareTag("Zombie"))
         {
             ZombieScript zombie = other.GetComponent<ZombieScript>();
             if (zombie != null)
             {
-                zombie.TakeDamage(1); 
+                zombie.TakeDamage(1);
             }
         }
     }

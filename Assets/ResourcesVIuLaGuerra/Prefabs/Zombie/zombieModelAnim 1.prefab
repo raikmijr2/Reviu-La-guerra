@@ -121,6 +121,7 @@ MonoBehaviour:
   chasingClips:
   - {fileID: 8300000, guid: 936298706dbc18c4d9505f2759d402cf, type: 3}
   - {fileID: 8300000, guid: 6757bd23ac3a8834292ba9637f13ead5, type: 3}
+  walkingClips: []
 --- !u!195 &9057834689190312421
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -140,7 +141,7 @@ NavMeshAgent:
   m_AutoBraking: 0
   m_AutoRepath: 1
   m_Height: 2
-  m_BaseOffset: 0
+  m_BaseOffset: -0.09
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
 --- !u!136 &980889326691090088
@@ -163,9 +164,9 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.5
-  m_Height: 2.014692
+  m_Height: 1.960532
   m_Direction: 1
-  m_Center: {x: 0, y: 0.999714, z: 0}
+  m_Center: {x: 0, y: 1.0267941, z: 0}
 --- !u!82 &6332715002684711882
 AudioSource:
   m_ObjectHideFlags: 0
@@ -175,7 +176,7 @@ AudioSource:
   m_GameObject: {fileID: 743201204056810628}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -43302571109702546, guid: 429016a525e22d6478b3ec625dc21bcb, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1

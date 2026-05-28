@@ -49,7 +49,8 @@ public class GunScript : MonoBehaviour
     public TrailRenderer bulletTrail;
     public ParticleSystem bulletImpact;
 
-    [HideInInspector]
+    
+ 
     public bool isGrounded = false;
 
     [Header("Audio Mixer Groups")]
@@ -75,13 +76,6 @@ public class GunScript : MonoBehaviour
         }
         audioSource.outputAudioMixerGroup = SFX;
 
-        /*Collider ownCollider = GetComponent<Collider>();
-        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-        if (ownCollider != null && playerObj != null)
-        {
-            foreach (Collider c in playerObj.GetComponentsInChildren<Collider>(true))
-                Physics.IgnoreCollision(ownCollider, c);
-        }*/
     }
 
     public void TryInsertMagazine()
@@ -138,6 +132,7 @@ public class GunScript : MonoBehaviour
     private void OnGrabStateChanged(InteractableStateChangeArgs args)
     {
         isGrabbed = (args.NewState == InteractableState.Select);
+        if (isGrabbed) isGrounded = false;
 
         if (isGrabbed && !hasBeenGrabbedOnce)
         {
@@ -154,6 +149,15 @@ public class GunScript : MonoBehaviour
     void Update()
     {
         if (grabInteractable == null) return;
+        isGrabbed = grabInteractable.State == Oculus.Interaction.InteractableState.Select;
+        if (isGrabbed) isGrounded = false;
+
+        if (transform.position.y < -1f)
+        {
+            Vector3 pos = transform.position;
+            pos.y = 0f;
+            transform.position = pos;
+        }
 
 
 
@@ -209,6 +213,7 @@ public class GunScript : MonoBehaviour
         {
             audioSource.pitch = Random.Range(0.9f, 1.1f);
             audioSource.PlayOneShot(gunAudio);
+            audioSource.pitch = 1f;
         }
 
 

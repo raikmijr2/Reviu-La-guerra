@@ -26,6 +26,7 @@ public class ZombieScript : MonoBehaviour
     private bool isHit = false;
     private bool hasEnteredHitAnim = false;
     private bool isPlayingChaseClip = false;
+    private bool isPlayingWalkClip = false;
     public float activationRange = 15f;
     public float chaseRange = 6f;
     public ZombieScript[] grupoZombies;
@@ -41,6 +42,7 @@ public class ZombieScript : MonoBehaviour
     public AudioClip walkClip;
     public AudioClip runClip;
     public AudioClip[] chasingClips;
+    public AudioClip[] walkingClips;
     public enum movementType { 
         statico, 
         randomMovement,
@@ -105,6 +107,9 @@ public class ZombieScript : MonoBehaviour
 
         if (isChasing && chasingClips.Length > 0 && !isPlayingChaseClip)
             StartCoroutine(PlayChaseClip());
+
+        if (!isChasing && walkingClips.Length > 0 && !isPlayingWalkClip)
+            StartCoroutine(PlayWalkClip());
     }
 
     private IEnumerator PlayChaseClip()
@@ -115,6 +120,16 @@ public class ZombieScript : MonoBehaviour
         audioSource.PlayOneShot(clip);
         yield return new WaitForSeconds(clip.length);
         isPlayingChaseClip = false;
+    }
+
+    private IEnumerator PlayWalkClip()
+    {
+        isPlayingWalkClip = true;
+        AudioClip clip = walkingClips[Random.Range(0, walkingClips.Length)];
+        audioSource.pitch = Random.Range(0.9f, 1.1f);
+        audioSource.PlayOneShot(clip);
+        yield return new WaitForSeconds(clip.length);
+        isPlayingWalkClip = false;
     }
     private void HandleHit()
     {
