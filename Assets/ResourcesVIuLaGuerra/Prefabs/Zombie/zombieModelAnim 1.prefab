@@ -112,6 +112,7 @@ MonoBehaviour:
   grupoZombies: []
   attackDistance: 1.5
   Pases: {fileID: -863394731521453106, guid: 429016a525e22d6478b3ec625dc21bcb, type: 2}
+  veusZombies: {fileID: 0}
   hitClips:
   - {fileID: 8300000, guid: 098d24b7010cd7143baf2e15e854f593, type: 3}
   - {fileID: 8300000, guid: 6dea1e1ef9eedc04ebd79df27a99de1f, type: 3}
@@ -119,8 +120,8 @@ MonoBehaviour:
   walkClip: {fileID: 8300000, guid: 77293fbd8c4960743b517244bae7c43b, type: 3}
   runClip: {fileID: 8300000, guid: 4e5213688899b434fa3ccd6f2048d3e6, type: 3}
   chasingClips:
-  - {fileID: 8300000, guid: 936298706dbc18c4d9505f2759d402cf, type: 3}
-  - {fileID: 8300000, guid: 6757bd23ac3a8834292ba9637f13ead5, type: 3}
+  - {fileID: 8300000, guid: ca7c2cb7e364104489bb732d90205767, type: 3}
+  - {fileID: 8300000, guid: 29a8f931612653245a6e05e0525613ef, type: 3}
   walkingClips: []
 --- !u!195 &9057834689190312421
 NavMeshAgent:
