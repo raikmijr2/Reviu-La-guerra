@@ -9,7 +9,7 @@ public class FinalScreenUI : MonoBehaviour
     {
         if (GameResult.playerWon)
         {
-            titleText.text = "VICTÒRIA";
+            titleText.text = "VICTORIA";
         }
         else
         {

@@ -52,6 +52,7 @@
     <Compile Include="Assets\Scripts\Gun.cs" />
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\WFX_Demo_RandomDir.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\PasosPlayerScript.cs" />
+    <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\UIButtonSoundScript.cs" />
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\CFX_Demo_RotateCamera.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\MeleAttackScript.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\DesvaneciCamaraFinal.cs" />
@@ -77,6 +78,7 @@
     <Compile Include="Assets\ModularFirstPersonController\FirstPersonController\FirstPersonController.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\SustoZombieApareceDetrasScript.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\UIElements\Scripts\VolumeSettings.cs" />
+    <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\UIButtonSoundOverride.cs" />
     <Compile Include="Assets\ResourcesVIuLaGuerra\Scripts\GameManagerScript.cs" />
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\WFX_Demo_DeleteAfterDelay.cs" />
     <Compile Include="Assets\JMO Assets\WarFX\Demo\Assets\WFX_Demo_New.cs" />
@@ -126,6 +128,7 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\VerzatileAkPack\Asset(s)_License_VerzatileDev.txt" />
     <None Include="Assets\InteriorShaderAll\Interior_Mapping\InteriorUVFunction.hlsl" />
+    <None Include="Assets\ResourcesVIuLaGuerra\UIElements\Font\Oswald\readme.txt" />
     <None Include="Assets\InteriorShaderAll\Interior_Mapping\InteriorSimple.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\Materials\NewFace.shader" />
