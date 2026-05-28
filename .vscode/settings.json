@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Reviu La guerra.slnx"
+    "dotnet.defaultSolution": "Reviu-La-guerra.slnx"
 }
