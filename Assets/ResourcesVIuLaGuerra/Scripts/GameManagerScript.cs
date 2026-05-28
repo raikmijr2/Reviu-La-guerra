@@ -27,9 +27,13 @@ public class GameManagerScript : MonoBehaviour
     private AudioSource lowHealthAudioSource;
     
 
-    void Start()
+    void Awake()
     {
         instance = this;
+    }
+
+    void Start()
+    {
         audioSource = GetComponent<AudioSource>();
         lowHealthAudioSource = gameObject.AddComponent<AudioSource>();
         lowHealthAudioSource.clip = lowHealthAudio;

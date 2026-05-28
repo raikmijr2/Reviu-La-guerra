@@ -8,7 +8,7 @@ public class DesvaneciCamaraFinal : MonoBehaviour
     public Image fadePanel;
     public AudioClip clip;
     public float fadeDuration = 2f;
-    public float sceneDelay = 10f;
+    public float sceneDelay = 5f;
 
     [Header("Locomotion a bloquear")]
     public GameObject[] locomotionObjects;
@@ -58,6 +58,6 @@ public class DesvaneciCamaraFinal : MonoBehaviour
             audioSource.PlayOneShot(clip);
 
         yield return new WaitForSeconds(sceneDelay);
-        SceneManager.LoadScene("FInal");
+        SceneManager.LoadScene("Final");
     }
 }
