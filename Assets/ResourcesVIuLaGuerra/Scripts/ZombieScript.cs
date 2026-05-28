@@ -11,7 +11,7 @@ public class ZombieScript : MonoBehaviour
     public float currentLife;
     public float speed;
     public float speedChasing = 1.25f;
-    public float maxLife = 3;
+    public float maxLife = 6;
     private bool isAttacking = false;
     private bool isDead = false;
     private bool isDying = false;
@@ -37,6 +37,7 @@ public class ZombieScript : MonoBehaviour
     private AudioSource audioSource;
     private AudioSource movementAudioSource;
     public AudioMixerGroup Pases;
+    public AudioMixerGroup veusZombies;
     public AudioClip[] hitClips;
     public AudioClip attackClip;
     public AudioClip walkClip;
@@ -116,9 +117,11 @@ public class ZombieScript : MonoBehaviour
     {
         isPlayingChaseClip = true;
         AudioClip clip = chasingClips[Random.Range(0, chasingClips.Length)];
+        audioSource.outputAudioMixerGroup = veusZombies;
         audioSource.pitch = Random.Range(0.9f, 1.1f);
         audioSource.PlayOneShot(clip);
         yield return new WaitForSeconds(clip.length);
+        audioSource.outputAudioMixerGroup = null;
         isPlayingChaseClip = false;
     }
 
@@ -126,9 +129,11 @@ public class ZombieScript : MonoBehaviour
     {
         isPlayingWalkClip = true;
         AudioClip clip = walkingClips[Random.Range(0, walkingClips.Length)];
+        audioSource.outputAudioMixerGroup = veusZombies;
         audioSource.pitch = Random.Range(0.9f, 1.1f);
         audioSource.PlayOneShot(clip);
         yield return new WaitForSeconds(clip.length);
+        audioSource.outputAudioMixerGroup = null;
         isPlayingWalkClip = false;
     }
     private void HandleHit()

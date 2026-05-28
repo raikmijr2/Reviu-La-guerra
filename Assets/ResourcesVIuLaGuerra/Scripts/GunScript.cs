@@ -87,6 +87,7 @@ public class GunScript : MonoBehaviour
             {
                 audioSource.pitch = Random.Range(0.9f, 1.1f);
                 audioSource.PlayOneShot(insertMagazineAudio);
+                audioSource.pitch = 1f;
             }
             currentMagazine.DisableGrab();
             currentMagazine.isInserted = true;
