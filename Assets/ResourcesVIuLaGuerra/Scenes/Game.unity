@@ -61225,6 +61225,77 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1fbc16bb339234ada837a6a4d9091e83, type: 3}
   m_PrefabInstance: {fileID: 317182121}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &317195996
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1100334482}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.51
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.23
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -12.19
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_Name
+      value: porta_pedra_clara_v2 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+--- !u!4 &317195997 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+  m_PrefabInstance: {fileID: 317195996}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &317195998 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e79f6346f011f4646bdaf14a475f6a6a, type: 3}
+  m_PrefabInstance: {fileID: 317195996}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &317411265
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -149255,6 +149326,93 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 26a6dc58860fe4eb393c9c9953539bae, type: 3}
   m_PrefabInstance: {fileID: 1962315696}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &809026184
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1100334482}
+    m_Modifications:
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_Name
+      value: finestra_casa_pedra_llarga (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 975592417122897965, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.0894139
+      objectReference: {fileID: 0}
+    - target: {fileID: 975592417122897965, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.542
+      objectReference: {fileID: 0}
+    - target: {fileID: 1823744756957989591, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+--- !u!4 &809026185 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+  m_PrefabInstance: {fileID: 809026184}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &809026186 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+  m_PrefabInstance: {fileID: 809026184}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &809106048
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -203004,6 +203162,8 @@ Transform:
   - {fileID: 1405970032}
   - {fileID: 1241435161}
   - {fileID: 240303190}
+  - {fileID: 1818856585}
+  - {fileID: 809026185}
   - {fileID: 524059026}
   - {fileID: 1115363907}
   - {fileID: 1014981262}
@@ -203014,6 +203174,7 @@ Transform:
   - {fileID: 486045862}
   - {fileID: 923009713}
   - {fileID: 864915583}
+  - {fileID: 317195997}
   - {fileID: 1627999183}
   - {fileID: 1496741531}
   - {fileID: 833352843}
@@ -239949,6 +240110,10 @@ MonoBehaviour:
     _prefab: Assets/3D models/Prefas_ventanas/finestra_casa_pedra_llarga (2).prefab
   - _gameObject: {fileID: 240303191}
     _prefab: Assets/3D models/Prefas_ventanas/finestra_casa_pedra_llarga (2).prefab
+  - _gameObject: {fileID: 1818856586}
+    _prefab: Assets/3D models/Prefas_ventanas/finestra_casa_pedra_llarga (2).prefab
+  - _gameObject: {fileID: 809026186}
+    _prefab: Assets/3D models/Prefas_ventanas/finestra_casa_pedra_llarga (2).prefab
   - _gameObject: {fileID: 524059027}
     _prefab: Assets/3D models/Edificis_v2/cantonada_pedra_v2_dreta.fbx
   - _gameObject: {fileID: 1115363908}
@@ -239968,6 +240133,8 @@ MonoBehaviour:
   - _gameObject: {fileID: 923009714}
     _prefab: Assets/3D models/Edificis_v2/paret_guix_clar.fbx
   - _gameObject: {fileID: 864915584}
+    _prefab: Assets/3D models/Edificis_v2/porta_pedra_clara_v2.fbx
+  - _gameObject: {fileID: 317195998}
     _prefab: Assets/3D models/Edificis_v2/porta_pedra_clara_v2.fbx
   - _gameObject: {fileID: 1627999184}
     _prefab: Assets/3D models/Edificis_v2/cantonada_pedra_v2_esquerra.fbx
@@ -340566,6 +340733,93 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6, y: 0, z: 10}
   m_Center: {x: -3, y: 0, z: -5}
+--- !u!1001 &1818856584
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1100334482}
+    m_Modifications:
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.47
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_Name
+      value: finestra_casa_pedra_llarga (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 975592417122897965, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.0894139
+      objectReference: {fileID: 0}
+    - target: {fileID: 975592417122897965, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.542
+      objectReference: {fileID: 0}
+    - target: {fileID: 1823744756957989591, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+--- !u!4 &1818856585 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 180848222185822090, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+  m_PrefabInstance: {fileID: 1818856584}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1818856586 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 705183685490887984, guid: eac3cabee49054897bfb7b5fa4a749f3, type: 3}
+  m_PrefabInstance: {fileID: 1818856584}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1818908692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -399840,7 +400094,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -18.415
+      value: -18.3671
       objectReference: {fileID: 0}
     - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -399848,7 +400102,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 43.556
+      value: 43.589
       objectReference: {fileID: 0}
     - target: {fileID: 1073977500838165565, guid: 2efdfda7edf5d72478a4d9484ac8781d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -400130,6 +400384,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1286014957}
     m_Modifications:
+    - target: {fileID: 4793630206521851124, guid: a6524ab32656aab448b9e475e5fed556, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -2085608923647711345, guid: 47c8c29d82107d64899f53983ac3fa39, type: 3}
+    - target: {fileID: 7305562140922988606, guid: a6524ab32656aab448b9e475e5fed556, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2708d452c0f044db99a0fd37491cb2bb, type: 2}
     - target: {fileID: 8442488790640898897, guid: a6524ab32656aab448b9e475e5fed556, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.035
