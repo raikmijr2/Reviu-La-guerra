@@ -1,4 +1,4 @@
-﻿using UnityEngine.Audio;
+using UnityEngine.Audio;
 using Oculus.Interaction;
 using System.Collections;
 using UnityEngine;

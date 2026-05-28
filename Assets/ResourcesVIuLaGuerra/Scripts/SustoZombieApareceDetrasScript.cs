@@ -4,7 +4,7 @@ public class SustoZombieApareceDetrasScript : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public GameObject zombiePrefab;
-    public GameObject colliderTrigger;
+
     void Start()
     {
         
@@ -20,7 +20,6 @@ public class SustoZombieApareceDetrasScript : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             zombiePrefab.SetActive(true);
-            colliderTrigger.SetActive(true);
             Destroy(gameObject);
         }
     }
